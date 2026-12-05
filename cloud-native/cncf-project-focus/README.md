@@ -7,9 +7,9 @@ description: >-
 
 # CNCF Project Focus
 
-A bi-weekly series exploring CNCF graduated and incubating projects through hands-on labs, production deployments, and Kyverno governance policies.
+A series exploring CNCF graduated and incubating projects through hands-on labs, production deployments, and Kyverno governance policies.
 
-Every episode follows the same structure: a working GitHub lab, a Medium deep-dive, and the governance policies I'd enforce if this ran in a regulated financial services platform. The series tries to show how these projects compose, episode by episode, into something that hangs together.
+Each episode pairs a carousel with hands-on labs, my own or the project's official ones, and a Medium deep-dive when there is more to say. The series tries to show how these projects compose, episode by episode, into something that hangs together.
 
 {% hint style="info" %}
 📚 **Series hub on GitHub:** A central index maintained alongside this site, tracking every episode, every arc and every supporting artifact: [CNCF Project Focus Series](https://github.com/christian-dussol-cloud-native/cloud-native-knowledge-hub/blob/main/CNCF-Project-Focus-Series.md)
