@@ -39,13 +39,13 @@ You cannot optimize what you cannot see. From metrics collection to distributed 
 
 ## Arc 3: Cloud Native AI Infrastructure
 
-**Status: in progress**
+**Status: complete**
 
 Three questions behind running an AI workload on Kubernetes, one per episode: how do workloads share a GPU, how do they get their data, and when is a workload admitted? Each episode has to show one primitive that Kubernetes absorbs, otherwise it does not belong in the arc.
 
 * Episode 7, [HAMi](arc-3-hami.md): Heterogeneous GPU sharing on Kubernetes
 * Episode 8, [Fluid](arc-3-fluid.md): Dataset orchestration and caching on Kubernetes
-* Episode 9, Kueue and Volcano: Batch admission and gang scheduling, closing the arc
+* Episode 9, [Kueue and Volcano](arc-3-kueue-volcano.md): Batch admission and gang scheduling, closing the arc
 
 The three compose into one chain: what the workload runs on, how it is fed, and who is allowed in. It is also where the CNCF draws its own line, with the AI Inference and Agentic track at KubeCon separating scheduling and accelerator utilization from model serving and routing.
 

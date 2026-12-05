@@ -17,6 +17,7 @@
   * [Episode 6: Istio](cloud-native/cncf-project-focus/arc-2-istio.md)
   * [Episode 7: HAMi](cloud-native/cncf-project-focus/arc-3-hami.md)
   * [Episode 8: Fluid](cloud-native/cncf-project-focus/arc-3-fluid.md)
+  * [Episode 9: Kueue and Volcano](cloud-native/cncf-project-focus/arc-3-kueue-volcano.md)
 
 ## AI Native
 
