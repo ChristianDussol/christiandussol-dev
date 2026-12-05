@@ -18,7 +18,7 @@ The China Merchants Bank case study puts it in one line: "when data is not ready
 
 ### 📎 Visual companion
 
-[CNCF Project Focus #8: Fluid carousel (PDF)](https://github.com/christian-dussol-cloud-native/fluid/blob/main/carousel/CNCF%20Project%20Focus%20%238%20-%20Fluid.pdf)
+[CNCF Project Focus #8: Fluid carousel (PDF)](https://github.com/christian-dussol-cloud-native/fluid/blob/main/carousel/cncf-project-focus-08-fluid.pdf)
 
 ### What the episode covers
 

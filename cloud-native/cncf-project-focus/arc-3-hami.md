@@ -16,7 +16,7 @@ Kubernetes counts `nvidia.com/gpu` as whole devices. A pod that needs 4000 MiB s
 
 ### 📎 Visual companion
 
-[CNCF Project Focus #7: HAMi carousel (PDF)](https://github.com/christian-dussol-cloud-native/hami/blob/main/carousel/CNCF%20Project%20Focus%20%237%20-%20HAMi.pdf)
+[CNCF Project Focus #7: HAMi carousel (PDF)](https://github.com/christian-dussol-cloud-native/hami/blob/main/carousel/cncf-project-focus-07-hami.pdf)
 
 ### What the episode covers
 
