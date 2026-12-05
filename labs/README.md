@@ -40,4 +40,4 @@ Where a lab needs a cloud account or a specific cluster version, it says so.
 
 [**Kubernetes operations**](kubernetes-operations.md). In-place pod resize, and the guardrails that have to exist before you enable it.
 
-All of it is open source under CC BY-SA 4.0.
+All of it is open source: code under Apache-2.0, documentation under CC BY-SA 4.0.
