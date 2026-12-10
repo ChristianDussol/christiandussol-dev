@@ -7,7 +7,7 @@
 * [Kubernetes](cloud-native/kubernetes/README.md)
   * [Command reference](cloud-native/kubernetes/command-reference.md)
   * [Resource management](cloud-native/kubernetes/resource-management.md)
-  * [Vertical scaling without the restart.](cloud-native/kubernetes/vertical-scaling-without-the-restart..md)
+  * [Vertical scaling without the restart](cloud-native/kubernetes/vertical-scaling-without-the-restart.md)
 * [CNCF Project Focus](cloud-native/cncf-project-focus/README.md)
   * [Episode 1: Knative](cloud-native/cncf-project-focus/arc-1-knative.md)
   * [Episode 2: Crossplane](cloud-native/cncf-project-focus/arc-1-crossplane.md)

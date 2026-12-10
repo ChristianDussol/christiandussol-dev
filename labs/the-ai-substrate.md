@@ -1,7 +1,7 @@
 ---
 description: >-
-  GPU tier fallback and model-aware inference routing, both runnable on a
-  laptop. Simulated hardware, real scheduling and routing decisions.
+  GPU tier fallback with DRA, inference simulated on CPU, and model-aware
+  routing with GAIE. Three labs on a laptop: simulated hardware, real decisions.
 ---
 
 # The AI substrate

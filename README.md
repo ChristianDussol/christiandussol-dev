@@ -40,8 +40,9 @@ Everything here starts with something that runs. The repository is the proof. Th
 * [**Cloud Computing**](cloud-computing/finops/), the hyperscaler layer and the FinOps discipline that makes it sustainable
 * [**Security**](cloud-ai-security/security/), the two OWASP Top 10s, for APIs and for LLMs, read from a platform seat
 * [**Learning Journey**](learning-journey/how-i-learn.md), the method, the certifications, and the study material they produced
-* [**Labs**](labs/), ten reproducible builds behind the writing. Most run on a laptop, no GPU and no cloud account required
+* [**Labs**](labs/), twelve reproducible builds behind the writing. Most run on a laptop, no GPU and no cloud account required
 * [**Knowledge Hub**](knowledge-hub.md), the code behind the writing, across three GitHub organizations
+* [**Community**](community/), the volunteer side: programme committees, CFP review, and a technical review panel
 
 ***
 

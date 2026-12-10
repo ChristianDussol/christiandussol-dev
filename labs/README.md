@@ -14,9 +14,11 @@ Each lab exists to answer a question I could not answer by reading. They are not
 
 Governance conditions measurement. Not the other way round.
 
-The same pattern appears in nine of these ten labs, and it was not planned. Kyverno sits at admission, and without it the layer above produces nothing worth having. Metrics from pods with no limits are meaningless. Traces from services with no instrumentation annotation are absent. Costs with no allocation labels cannot be attributed. A resize with no ceiling is an unbounded write to your bill. A policy with no test is a guess in YAML.
+The same pattern runs through most of these twelve labs, and it was not planned. Kyverno sits at admission, and without it the layer above produces nothing worth having. Metrics from pods with no limits are meaningless. Traces from services with no instrumentation annotation are absent. Costs with no allocation labels cannot be attributed. A resize with no ceiling is an unbounded write to your bill. A policy with no test is a guess in YAML.
 
 That constraint is not a compliance overhead bolted on afterwards. It is what makes the data downstream mean anything.
+
+Two labs take the opposite case, and that is why they earn their place. The service mesh lab asks what you can still observe when nobody enforced anything. The serving simulator has no admission layer at all, and its question is where simulation stops being evidence.
 
 ## Reproducible on purpose
 
@@ -32,9 +34,9 @@ Where a lab needs a cloud account or a specific cluster version, it says so.
 
 [**Infrastructure foundations**](infrastructure-foundations.md). Serverless economics with Knative, a universal control plane with Crossplane, eBPF networking and PCI-DSS segmentation with Cilium.
 
-[**Observability**](observability.md). Cost attribution with Prometheus, and a unified telemetry pipeline with OpenTelemetry. Both make the same point: what you can observe is decided at admission.
+[**Observability**](observability.md). Cost attribution with Prometheus, a unified telemetry pipeline with OpenTelemetry, and service mesh telemetry with Istio. The first two make the same point, that what you can observe is decided at admission. The third asks what is left when nobody enforced anything.
 
-[**The AI substrate**](the-ai-substrate.md). GPU tier fallback with DRA, and model-aware inference routing with GAIE. Simulated hardware, real scheduling decisions.
+[**The AI substrate**](the-ai-substrate.md). GPU tier fallback with DRA, a CPU-only serving simulator with BLIS, and model-aware inference routing with GAIE. Simulated hardware, real scheduling and routing decisions.
 
 [**The agentic layer**](the-agentic-layer.md). A governed MCP server exposing cost data under least privilege, and three composable Kyverno Skills.
 

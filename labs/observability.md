@@ -1,7 +1,7 @@
 ---
 description: >-
-  Metrics and traces are only worth collecting if something guarantees their
-  inputs. Two labs where governance at admission is what makes the data usable.
+  Metrics, traces and mesh telemetry. Three labs on what makes observability
+  data usable, and on what you can still observe when nobody enforced anything.
 ---
 
 # Observability
