@@ -30,6 +30,12 @@ A distributed AI training job needs all its GPUs at once. By default, Kubernetes
 * **Side by side.** Admission decides when a job may start; scheduling decides where its pods land. Kueue leaves node choice to kube-scheduler. Volcano's scheduler does both: enqueue gates pod creation, and the gang plugin places
 * **And what they do not do.** Kueue does not pick the node. Quota is not placement: without topology-aware scheduling, an admitted job can still get stuck. Native gang scheduling is off by default, in beta since Kubernetes v1.37 behind a feature gate. And Volcano only schedules the pods that name it; other pods keep using kube-scheduler
 
+### Read the deep-dive
+
+Medium article: [Understanding Kueue and Volcano: how a distributed job gets all its GPUs at once](https://medium.com/@christian.dussol/understanding-kueue-and-volcano-how-a-distributed-job-gets-all-its-gpus-at-once-6d3b104a6de6)
+
+The article explains how a distributed job gets all its GPUs at once, with outputs from the official quick starts: how Kueue admits a job and why quota does not say where the GPUs are, how Volcano schedules a group, gang scheduling inside kube-scheduler, and what they do not do.
+
 ### Run it yourself
 
 Two official quick starts, no GPU needed. The Kueue Quick Start runs a job through a queue. The Volcano Quick Start, Deploy a Volcano Job, starts three pods as one group.
@@ -38,4 +44,4 @@ Two official quick starts, no GPU needed. The Kueue Quick Start runs a job throu
 
 ### Closing the arc
 
-HAMi shares the GPU, Fluid feeds it, Kueue and Volcano decide who gets in. China Merchants Bank runs Kueue, HAMi and Fluid together in one platform, and its CNCF case study says the gain "cannot be attributed to any single component". Next comes the Cloud Native AI Platform arc: from running jobs to serving models and running agents.
+HAMi shares the GPU, Fluid feeds it, Kueue and Volcano decide who gets in. China Merchants Bank runs Kueue, HAMi and Fluid together in one platform, and its CNCF case study says the gain "cannot be attributed to any single component". Next comes the inference arc: how a model is served and how its requests are routed, with llm-d and vLLM, then the Gateway API Inference Extension and KServe.
