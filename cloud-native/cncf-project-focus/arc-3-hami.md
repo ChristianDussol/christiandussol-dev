@@ -20,18 +20,27 @@ Kubernetes counts `nvidia.com/gpu` as whole devices. A pod that needs 4000 MiB s
 
 ### What the episode covers
 
-* **Who actually needs a slice.** Small-model inference, notebooks, dev and CI are a good fit. Large-model serving depends, since vLLM takes most of the GPU memory it sees by default and wants sizing before sharing. Large-model training is a poor fit: a job that keeps every compute unit busy gains nothing from being split
-* **The three ways to share, and what each one gives up.** Time-slicing lets pods take turns, and nothing stops one of them from using all the memory. MIG splits the card physically, on selected recent NVIDIA GPUs such as A100 and H100. Software partitioning enforces memory and compute limits from a library inside the container, and leaves cache and memory bandwidth unpartitioned
+* **Who actually needs a slice.** Small-model inference, notebooks, dev and CI are a good fit. Large-model serving depends, since vLLM targets 90% of GPU memory by default and wants sizing before sharing. Large-model training is a poor fit: a job that keeps every compute unit busy gains nothing from being split
 * **What HAMi is.** Heterogeneous AI computing virtualization middleware: an open source platform for managing heterogeneous AI computing devices in Kubernetes clusters, which lets several containers and workloads share a device. CNCF Sandbox in August 2024, Incubating since July 2026, with v2.9.0 used in this episode's labs
-* **Four components, one per layer.** A mutating webhook at admission, a scheduler extender in the control plane, a device plugin on the node, and HAMi-core loaded inside the container
 * **The mechanism in four steps.** EXPOSE, SHARE, LIMIT, MEASURE. Each physical GPU is registered as ten schedulable slots by default. Two pods with the same `nvidia.com/gpumem` request land on the same card. And `nvidia-smi` inside the container reports the ceiling it was given rather than the 15360 MiB the card actually has
-* **The DRA path, marked experimental.** The same slice requested through a `ResourceClaim` instead. DRA replaces the scheduling path, and HAMi-core still enforces the memory limit in the container
+* **The DRA path, marked experimental.** The same slice requested through a `ResourceClaim` instead. DRA replaces the scheduling path, and HAMi-core still enforces the limits in the container
 
-### Read the deep-dive
+### Three ways to share a GPU
 
-Medium article: [Understanding HAMi: how Kubernetes pods share a GPU](https://medium.com/@christian.dussol/understanding-hami-how-kubernetes-pods-share-a-gpu-825a879b6e30)
+| Approach              | How it works                                                              | What it gives up                                    |
+| --------------------- | ------------------------------------------------------------------------- | --------------------------------------------------- |
+| Time-slicing          | Pods take turns on the GPU                                                | Nothing stops one of them from using all the memory |
+| MIG                   | The GPU is split physically, each partition with its own memory and cores | Available only on selected NVIDIA data-center GPUs  |
+| Software partitioning | A library inside each container enforces memory and compute limits        | Cache and memory bandwidth are not partitioned      |
 
-The article explains how HAMi shares a GPU, with outputs from the official HAMi labs: the memory ceiling, the compute share, the DRA path, and when HAMi is the wrong tool.
+### Four components, one per layer
+
+| Component          | Layer         | What it does                                            |
+| ------------------ | ------------- | ------------------------------------------------------- |
+| Mutating webhook   | Admission     | Sets `schedulerName: hami-scheduler` on GPU pods        |
+| Scheduler extender | Control plane | Picks a GPU with room, writes the allocation            |
+| Device plugin      | Node          | Registers the GPU, injects HAMi-core into the container |
+| HAMi-core          | Container     | Enforces the memory and compute limits at runtime       |
 
 ### Run it yourself
 

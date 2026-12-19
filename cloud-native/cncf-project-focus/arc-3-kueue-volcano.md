@@ -22,19 +22,20 @@ A distributed AI training job needs all its GPUs at once. By default, Kubernetes
 ### What the episode covers
 
 * **The primitive: gang scheduling.** "Gang scheduling ensures that a group of Pods are scheduled on an 'all-or-nothing' basis." No half-started job holds GPUs it cannot use
-* **Three components can enforce the rule, each in its own way.** Admission with Kueue, which decides when a job may start. A separate scheduler with Volcano, with queues and fair sharing on top. And kube-scheduler itself, gang only, in beta and off by default
-* **What Kueue is.** "Kueue is a Kubernetes-native queueing and scheduling system that decides when, where and how your training, inference and batch workloads run." A Kubernetes subproject owned by SIG Scheduling, with v0.20.4 released in October 2026. It decides when a job starts and on which resources; kube-scheduler picks the node
+* **What Kueue is.** "Kueue is a Kubernetes-native queueing and scheduling system that decides when, where and how your training, inference and batch workloads run." It decides when a job starts and on which resources; kube-scheduler picks the node
 * **Admit only when the quota fits.** SUBMIT, QUEUE, ADMIT, RUN: the job waits, suspended, until the quota for all its pods can be reserved at once. And look at where the GPUs are: quota counts GPUs in total, while a pod needs its GPUs on one node
-* **What Volcano is.** "A Kubernetes native system for high-performance workloads." Project created in March 2019, accepted into the CNCF Sandbox on 9 April 2020, CNCF Incubating since 21 March 2022, with v1.16.0 released in October 2026. It places a job's pods as one PodGroup, and below the minimum it places none
-* **Built into kube-scheduler, in beta.** kube-scheduler can now place a group of pods in one decision: wait, reach the quorum, place all
-* **Side by side.** Admission decides when a job may start; scheduling decides where its pods land. Kueue leaves node choice to kube-scheduler. Volcano's scheduler does both: enqueue gates pod creation, and the gang plugin places
+* **What Volcano is.** "A Kubernetes native system for high-performance workloads." It places a job's pods as one PodGroup, and below the minimum it places none
 * **And what they do not do.** Kueue does not pick the node. Quota is not placement: without topology-aware scheduling, an admitted job can still get stuck. Native gang scheduling is off by default, in beta since Kubernetes v1.37 behind a feature gate. And Volcano only schedules the pods that name it; other pods keep using kube-scheduler
 
-### Read the deep-dive
+### Three ways to enforce all-or-nothing
 
-Medium article: [Understanding Kueue and Volcano: how a distributed job gets all its GPUs at once](https://medium.com/@christian.dussol/understanding-kueue-and-volcano-how-a-distributed-job-gets-all-its-gpus-at-once-6d3b104a6de6)
+Admission decides when a job may start. Scheduling decides where its pods land. The three mechanisms sit at different points on that line.
 
-The article explains how a distributed job gets all its GPUs at once, with outputs from the official quick starts: how Kueue admits a job and why quota does not say where the GPUs are, how Volcano schedules a group, gang scheduling inside kube-scheduler, and what they do not do.
+| Mechanism      | What it decides                                                                                      | Where it stands                                                                                                       |
+| -------------- | ---------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| Kueue          | Admission only: when a job may start, and against which quota. Node choice is left to kube-scheduler | Kubernetes subproject owned by SIG Scheduling, v0.20.4 released in October 2026                                       |
+| Volcano        | Both: enqueue gates pod creation, and the gang plugin places the pods as one group                   | Created in March 2019, CNCF Sandbox on 9 April 2020, Incubating since 21 March 2022, v1.16.0 released in October 2026 |
+| kube-scheduler | Placement only: wait, reach the quorum, place all the pods in one decision                           | Built in, beta since Kubernetes v1.37, off by default behind a feature gate                                           |
 
 ### Run it yourself
 
@@ -44,4 +45,4 @@ Two official quick starts, no GPU needed. The Kueue Quick Start runs a job throu
 
 ### Closing the arc
 
-HAMi shares the GPU, Fluid feeds it, Kueue and Volcano decide who gets in. China Merchants Bank runs Kueue, HAMi and Fluid together in one platform, and its CNCF case study says the gain "cannot be attributed to any single component". Next comes the inference arc: how a model is served and how its requests are routed, with llm-d and vLLM, then the Gateway API Inference Extension and KServe.
+HAMi shares the GPU, Fluid feeds it, Kueue and Volcano decide who gets in. China Merchants Bank runs Kueue, HAMi and Fluid together in one platform, and its CNCF case study says the gain "cannot be attributed to any single component". Next comes the Cloud Native AI Platform arc: from running jobs to serving models and running agents.
