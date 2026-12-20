@@ -25,16 +25,9 @@ Everything here starts with something that runs. The repository is the proof. Th
 
 ***
 
-### The rest of the site
+### Browse by section
 
-* [**Cloud Native**](cloud-native/kubernetes/), the infrastructure foundation: Kubernetes internals, policy-as-code, observability
-* [**AI Native**](ai-native/kubernetes-ai-conformance.md), what is being built on top: GPU allocation, distributed inference, agentic protocols
-* [**Cloud Computing**](cloud-computing/finops/), the hyperscaler layer and the FinOps discipline that makes it sustainable
-* [**Security**](cloud-ai-security/security/), the two OWASP Top 10s, for APIs and for LLMs, read from a platform seat
-* [**Learning Journey**](learning-journey/how-i-learn.md), the method, the certifications, and the study material they produced
-* [**Labs**](labs/), twelve reproducible builds behind the writing. Most run on a laptop, no GPU and no cloud account required
-* [**Knowledge Hub**](knowledge-hub.md), the code behind the writing, across three GitHub organizations
-* [**Community**](community/), the volunteer side: programme committees, CFP review, and a technical review panel
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Cloud Native</strong></td><td>The infrastructure foundation: Kubernetes internals, policy-as-code, observability.</td><td><a href="cloud-native/kubernetes/">kubernetes</a></td></tr><tr><td><strong>AI Native</strong></td><td>What is being built on top: GPU allocation, distributed inference, agentic protocols.</td><td><a href="ai-native/kubernetes-ai-conformance.md">kubernetes-ai-conformance.md</a></td></tr><tr><td><strong>Cloud Computing</strong></td><td>The hyperscaler layer, and the FinOps discipline that makes it sustainable.</td><td><a href="cloud-computing/finops/">finops</a></td></tr><tr><td><strong>Security</strong></td><td>The two OWASP Top 10s, for APIs and for LLMs, read from a platform seat.</td><td><a href="cloud-ai-security/security/">security</a></td></tr><tr><td><strong>Learning Journey</strong></td><td>The method, the certifications, and the study material they produced.</td><td><a href="learning-journey/how-i-learn.md">how-i-learn.md</a></td></tr><tr><td><strong>Labs</strong></td><td>Twelve reproducible builds behind the writing. Most run on a laptop, no GPU and no cloud account required.</td><td><a href="labs/">labs</a></td></tr><tr><td><strong>Knowledge Hub</strong></td><td>The code behind the writing, across three GitHub organizations.</td><td><a href="knowledge-hub.md">knowledge-hub.md</a></td></tr><tr><td><strong>Community</strong></td><td>The volunteer side: programme committees, CFP review, and a technical review panel.</td><td><a href="community/">community</a></td></tr></tbody></table>
 
 ***
 
