@@ -10,7 +10,7 @@ description: >-
 
 The first episode of the CNCF Project Focus series examines Knative as a serverless substrate: scale-to-zero economics, the split between Serving and Eventing and the governance challenge of running ephemeral workloads in a regulated environment.
 
-<figure><img src="https://3864580007-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F782Y46kG3IDKMjaaCmCh%2Fuploads%2F3LAMPibyLyHuv7vjqtSJ%2F1.png?alt=media&#x26;token=8e610a88-2b3d-44d2-80e9-8e3dcdc1bff7" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1 (7).png" alt="" width="563"><figcaption></figcaption></figure>
 
 ## 📎Visual companion
 
@@ -25,6 +25,4 @@ The first episode of the CNCF Project Focus series examines Knative as a serverl
 
 ## Read the deep-dive
 
-* **Medium article**: [Knative: stop paying for idle Kubernetes pods](https://medium.com/@christian.dussol/knative-stop-paying-for-idle-kubernetes-pods-ac5e6ec350fa)
-* **GitHub lab**: [github.com/christian-dussol-cloud-native/knative](https://github.com/christian-dussol-cloud-native/knative)
-* **Runnable lab**: [Serverless: scale-to-zero economics with Knative](../../labs/infrastructure-foundations.md)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>Knative: stop paying for idle Kubernetes pods</td><td><a href="https://medium.com/@christian.dussol/knative-stop-paying-for-idle-kubernetes-pods-ac5e6ec350fa">https://medium.com/@christian.dussol/knative-stop-paying-for-idle-kubernetes-pods-ac5e6ec350fa</a></td></tr><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub lab</strong></td><td>christian-dussol-cloud-native/knative</td><td><a href="https://github.com/christian-dussol-cloud-native/knative">https://github.com/christian-dussol-cloud-native/knative</a></td></tr><tr><td><h3><i class="fa-flask" style="color:$info;">:flask:</i></h3></td><td><strong>Runnable lab</strong></td><td>Serverless: scale-to-zero economics with Knative</td><td><a href="../../labs/infrastructure-foundations.md">infrastructure-foundations.md</a></td></tr></tbody></table>
