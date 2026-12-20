@@ -16,8 +16,8 @@ Two branches sit under this section.
 
 CNCF Project Focus is organized by thematic arc rather than by project popularity. Nine episodes so far, three to an arc.
 
-| Arc                            | Projects                         |
-| ------------------------------ | -------------------------------- |
-| Infrastructure foundations     | Knative, Crossplane, Cilium      |
-| Observability                  | Prometheus, OpenTelemetry, Istio |
-| Cloud Native AI infrastructure | HAMi, Fluid, Kueue and Volcano   |
+|               Arc              |             Projects             |
+| :----------------------------: | :------------------------------: |
+|   Infrastructure foundations   |    Knative, Crossplane, Cilium   |
+|          Observability         | Prometheus, OpenTelemetry, Istio |
+| Cloud Native AI infrastructure |  HAMi, Fluid, Kueue and Volcano  |
