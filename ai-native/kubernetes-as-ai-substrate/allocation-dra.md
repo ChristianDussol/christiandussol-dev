@@ -39,4 +39,4 @@ I wrote this from the allocation side: getting the right accelerator to the righ
 
 Faseela K and Sunyanan Choochotkaew proposed that vendors describe power characteristics in the ResourceSlice, which turns DRA from an allocation API into Kubernetes' contract with hardware vendors. Same mechanism, different question: not which device fits, but what it costs to run.
 
-→ [Conference highlight: Kubernetes and the missing half of energy-aware scheduling](../../field-notes.md)
+→ [Conference highlight: Kubernetes and the missing half of energy-aware scheduling](../../field-notes/)

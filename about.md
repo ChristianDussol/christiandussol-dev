@@ -45,7 +45,7 @@ Kubernetes is being reshaped from the hardware upward to carry this. Allocation,
 
 ### Where to start
 
-Navigation lives on the home page, which maps the series and the sections. If you want one recommendation instead: [**Field Notes**](field-notes.md). The deep-dives prove what I know. Field Notes shows how I decide, including the times I got it wrong, and that is the faster way to work out whether we think alike.
+Navigation lives on the home page, which maps the series and the sections. If you want one recommendation instead: [**Field Notes**](field-notes/). The deep-dives prove what I know. Field Notes shows how I decide, including the times I got it wrong, and that is the faster way to work out whether we think alike.
 
 If any of this resonates, if you're building at the same intersection, or thinking about it, I'd be glad to hear from you.
 

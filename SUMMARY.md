@@ -65,7 +65,16 @@
 
 ***
 
-* [Field Notes](field-notes.md)
+* [Field Notes](field-notes/README.md)
+  * [What I'm Reading in the CNCF AI Ecosystem](field-notes/cncf-ai-ecosystem-june-2026.md)
+  * [Notes from "where the agentic stack is being built"](field-notes/agentic-stack-amsterdam.md)
+  * [Kubernetes and the Missing Half of Energy-Aware Scheduling](field-notes/energy-aware-scheduling.md)
+  * [Digital Sovereignty: What I Got Wrong](field-notes/digital-sovereignty-what-i-got-wrong.md)
+  * [The AI-Native Shift: What KubeCon Amsterdam Made Me Realize About a Decade of Cloud Native](field-notes/the-ai-native-shift.md)
+  * [Why Does Backstage Work, and Under What Conditions? Notes from an Investigation](field-notes/backstage-under-what-conditions.md)
+  * [Why Kyverno Became My Go-To Solution for Kubernetes Security and Compliance](field-notes/why-kyverno.md)
+  * [Team Topologies: The Blueprint for Cloud & AI Transformations](field-notes/team-topologies.md)
+  * [How Scott Young's Ultra-Learning Method Changed How I Learned Kubernetes](field-notes/ultra-learning-kubernetes.md)
 * [Knowledge Hub](knowledge-hub.md)
 * [Labs](labs/README.md)
   * [Infrastructure foundations](labs/infrastructure-foundations.md)
