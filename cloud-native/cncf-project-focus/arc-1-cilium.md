@@ -11,7 +11,7 @@ description: >-
 
 eBPF is the technology that quietly rewrote the Kubernetes networking layer. This episode dissects Cilium as the reference implementation: what it replaces, what it enables and the common misconception about where iptables actually lives.
 
-<figure><img src="https://3864580007-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F782Y46kG3IDKMjaaCmCh%2Fuploads%2FivKawqCpqvhbyVZNeFPY%2F1.png?alt=media&#x26;token=bb3af912-4707-49f9-aee7-b32ab9221922" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 📎Visual companion
 
@@ -26,6 +26,4 @@ eBPF is the technology that quietly rewrote the Kubernetes networking layer. Thi
 
 ### Read the deep-dive
 
-* **Medium article** (published in AWS in Plain English): [Cilium — Eliminating the hidden network overhead in Kubernetes](https://aws.plainenglish.io/cilium-eliminating-the-hidden-network-overhead-in-kubernetes-cfa6ac10d084)
-* **GitHub lab**: [github.com/christian-dussol-cloud-native/cilium](https://github.com/christian-dussol-cloud-native/cilium)
-* **Runnable lab**: [Networking: eBPF, policy and observability](../../labs/infrastructure-foundations.md)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>Cilium: eliminating the hidden network overhead in Kubernetes, in AWS in Plain English</td><td><a href="https://aws.plainenglish.io/cilium-eliminating-the-hidden-network-overhead-in-kubernetes-cfa6ac10d084">https://aws.plainenglish.io/cilium-eliminating-the-hidden-network-overhead-in-kubernetes-cfa6ac10d084</a></td></tr><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub lab</strong></td><td>christian-dussol-cloud-native/cilium</td><td><a href="https://github.com/christian-dussol-cloud-native/cilium">https://github.com/christian-dussol-cloud-native/cilium</a></td></tr><tr><td><h3><i class="fa-flask" style="color:$info;">:flask:</i></h3></td><td><strong>Runnable lab</strong></td><td>Networking: eBPF, policy and observability</td><td><a href="../../labs/infrastructure-foundations.md">infrastructure-foundations.md</a></td></tr></tbody></table>

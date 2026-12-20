@@ -11,7 +11,7 @@ description: >-
 
 The first episode of Arc 2 treats Prometheus not as a monitoring tool but as the metrics substrate of the entire observability stack. PromQL for FinOps, kube-prometheus-stack as a reference deployment and the governance layer that turns raw metrics into actionable cost data.
 
-<figure><img src="https://3864580007-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F782Y46kG3IDKMjaaCmCh%2Fuploads%2F7Q0jOK9WcsCAtfsN7kkc%2F1.png?alt=media&#x26;token=ea67d885-0fcd-4287-85cf-749fd0e1f52f" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1 (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 📎Visual companion
 
@@ -26,6 +26,4 @@ The first episode of Arc 2 treats Prometheus not as a monitoring tool but as the
 
 ### Read the deep-dive
 
-* **Medium article**: [Prometheus: Not just Monitoring, the Foundation of every cost decision you'll make](https://medium.com/@christian.dussol/prometheus-not-just-monitoring-the-foundation-of-every-cost-decision-youll-make-50ae3c2c0beb)
-* **GitHub lab**: [github.com/christian-dussol-cloud-native/prometheus](https://github.com/christian-dussol-cloud-native/prometheus)
-* **Runnable lab**: [Metrics: cost attribution with Prometheus and Kyverno](../../labs/observability.md)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>Prometheus: not just monitoring, the foundation of every cost decision you'll make</td><td><a href="https://medium.com/@christian.dussol/prometheus-not-just-monitoring-the-foundation-of-every-cost-decision-youll-make-50ae3c2c0beb">https://medium.com/@christian.dussol/prometheus-not-just-monitoring-the-foundation-of-every-cost-decision-youll-make-50ae3c2c0beb</a></td></tr><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub lab</strong></td><td>christian-dussol-cloud-native/prometheus</td><td><a href="https://github.com/christian-dussol-cloud-native/prometheus">https://github.com/christian-dussol-cloud-native/prometheus</a></td></tr><tr><td><h3><i class="fa-flask" style="color:$info;">:flask:</i></h3></td><td><strong>Runnable lab</strong></td><td>Metrics: cost attribution with Prometheus and Kyverno</td><td><a href="../../labs/observability.md">observability.md</a></td></tr></tbody></table>

@@ -10,7 +10,7 @@ description: >-
 
 Crossplane is the most underrated CNCF project in the platform engineering space. This episode walks through the four core components, the migration path from Terraform and why Compositions are the right abstraction for a platform contract.
 
-<figure><img src="https://3864580007-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F782Y46kG3IDKMjaaCmCh%2Fuploads%2FdVJLXMUsBQErjFYXtMdf%2FCNCF%20Project%20Focus%20%232%20-%20Crossplane.png?alt=media&#x26;token=77d86125-0f4d-469e-a8c7-d0302ec188d6" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/CNCF Project Focus #2 - Crossplane.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 📎Visual companion
 
@@ -25,6 +25,4 @@ Crossplane is the most underrated CNCF project in the platform engineering space
 
 ### Read the deep-dive
 
-* **Medium article** (published in AWS in Plain English): [From Terraform to Crossplane](https://aws.plainenglish.io/from-terraform-to-crossplane-exploring-multi-cloud-infrastructure-management-7dd65f3a81c7)
-* **GitHub lab**: [github.com/christian-dussol-cloud-native/crossplane](https://github.com/christian-dussol-cloud-native/crossplane)
-* **Runnable lab**: [Control plane: one API across three clouds](../../labs/infrastructure-foundations.md)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>From Terraform to Crossplane, in AWS in Plain English</td><td><a href="https://aws.plainenglish.io/from-terraform-to-crossplane-exploring-multi-cloud-infrastructure-management-7dd65f3a81c7">https://aws.plainenglish.io/from-terraform-to-crossplane-exploring-multi-cloud-infrastructure-management-7dd65f3a81c7</a></td></tr><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub lab</strong></td><td>christian-dussol-cloud-native/crossplane</td><td><a href="https://github.com/christian-dussol-cloud-native/crossplane">https://github.com/christian-dussol-cloud-native/crossplane</a></td></tr><tr><td><h3><i class="fa-flask" style="color:$info;">:flask:</i></h3></td><td><strong>Runnable lab</strong></td><td>Control plane: one API across three clouds</td><td><a href="../../labs/infrastructure-foundations.md">infrastructure-foundations.md</a></td></tr></tbody></table>
