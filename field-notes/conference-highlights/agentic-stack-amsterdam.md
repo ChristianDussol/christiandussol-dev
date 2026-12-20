@@ -14,4 +14,4 @@ The report covers the keynotes, the July MCP revision presented by its co-creato
 
 → [LinkedIn Pulse](https://www.linkedin.com/pulse/notes-from-where-agentic-stack-being-built-christian-dussol-vjhle/) · [Medium](https://medium.com/@christian.dussol/notes-from-where-the-agentic-stack-is-being-built-9d5d68b5708c)
 
-→ The three projects this event was about: [AAIF Project Focus](../ai-native/aaif-project-focus/)
+→ The three projects this event was about: [AAIF Project Focus](../../ai-native/aaif-project-focus/)
