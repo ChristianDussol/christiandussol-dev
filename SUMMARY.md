@@ -53,8 +53,8 @@
 
 ## Cloud Computing
 
-* [FinOps](cloud-computing/finops/README.md)
-  * [Turning cloud spending into competitive advantage](cloud-computing/finops/turning-cloud-spending-into-competitive-advantage.md)
+* [Cloud Computing](cloud-computing/overview/README.md "Overview")
+  * [Turning cloud spending into competitive advantage](cloud-computing/overview/turning-cloud-spending-into-competitive-advantage.md)
 
 ## Learning Journey
 
