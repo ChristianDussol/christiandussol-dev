@@ -62,6 +62,7 @@
 * [Guides](learning-journey/guides/README.md)
   * [Azure Architecture Decision Guides](learning-journey/guides/azure-architecture-decision-guides.md)
   * [Kubernetes References](learning-journey/guides/kubernetes-references.md)
+* [Certifications](learning-journey/certifications.md)
 
 ***
 
