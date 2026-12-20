@@ -37,6 +37,10 @@ Admission decides when a job may start. Scheduling decides where its pods land. 
 | Volcano        | Both: enqueue gates pod creation, and the gang plugin places the pods as one group                   | Created in March 2019, CNCF Sandbox on 9 April 2020, Incubating since 21 March 2022, v1.16.0 released in October 2026 |
 | kube-scheduler | Placement only: wait, reach the quorum, place all the pods in one decision                           | Built in, beta since Kubernetes v1.37, off by default behind a feature gate                                           |
 
+### Read the deep-dive
+
+→ [Understanding Kueue and Volcano: how a distributed job gets all its GPUs at once](https://medium.com/@christian.dussol/understanding-kueue-and-volcano-how-a-distributed-job-gets-all-its-gpus-at-once-6d3b104a6de6)
+
 ### Run it yourself
 
 Two official quick starts, no GPU needed. The Kueue Quick Start runs a job through a queue. The Volcano Quick Start, Deploy a Volcano Job, starts three pods as one group.

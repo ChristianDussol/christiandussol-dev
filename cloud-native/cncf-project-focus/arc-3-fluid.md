@@ -36,6 +36,10 @@ The China Merchants Bank case study puts it in one line: "when data is not ready
 | A cache you run yourself | Reads are shared, after the first one                            | You, as a separate service               |
 | Fluid                    | A cache engine declared, filled and placed as Kubernetes objects | Kubernetes, from a Dataset and a Runtime |
 
+### Read the deep-dive
+
+→ [Understanding Fluid: how Kubernetes pods get their data next to the GPU](https://medium.com/@christian.dussol/understanding-fluid-how-kubernetes-pods-get-their-data-next-to-the-gpu-f91fb67222e9)
+
 ### Run it yourself
 
 Four official tutorials, in the order the episode follows them. Quick Start installs Fluid on a cluster. Accelerate Data Accessing (POSIX) reads the same data twice. Data Preloading warms the cache before the pod starts. Cache Co-locality runs the pod next to its cache. The timings in the carousel come from those tutorials, with the caveat the documentation itself states: they depend on your network environment.

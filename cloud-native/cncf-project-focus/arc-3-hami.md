@@ -42,6 +42,10 @@ Kubernetes counts `nvidia.com/gpu` as whole devices. A pod that needs 4000 MiB s
 | Device plugin      | Node          | Registers the GPU, injects HAMi-core into the container |
 | HAMi-core          | Container     | Enforces the memory and compute limits at runtime       |
 
+### Read the deep-dive
+
+→ [Understanding HAMi: how Kubernetes pods share a GPU](https://medium.com/@christian.dussol/understanding-hami-how-kubernetes-pods-share-a-gpu-825a879b6e30)
+
 ### Run it yourself
 
 The episode points at the official HAMi labs rather than at a lab of my own, and every output in the carousel carries the lab it came from. Lab 2 runs on a laptop with a fake GPU and no hardware. Labs 1 and 3 need one cloud VM with a T4. Lab 4 covers the DRA path, on Kubernetes 1.34 or later with the `DRAConsumableCapacity` feature gate.
