@@ -1,7 +1,7 @@
 ---
 description: >-
   Twelve certifications across cloud, platform, data, security and FinOps, with
-  their credentials, and the two in progress.
+  their credentials, the two in progress, and one recognition badge.
 ---
 
 # Certifications
@@ -19,6 +19,12 @@ Twelve obtained, two in progress. What they are for, and where they stop, is on 
 ### Methodologies
 
 <table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><img src="../.gitbook/assets/badge-safe-4-agilist.png" alt="Certified SAFe 4 Agilist" data-size="line"></td><td><strong>Certified SAFe 4 Agilist</strong></td><td>SAFe by Scaled Agile, foundational level. Lean-Agile principles, delivering value through Agile Release Trains, and Lean-Agile budgeting.</td><td><a href="https://www.credly.com/badges/2c9c64f0-eb12-4aab-94e3-5f0f993c959c/linked_in_profile">https://www.credly.com/badges/2c9c64f0-eb12-4aab-94e3-5f0f993c959c/linked_in_profile</a></td></tr></tbody></table>
+
+### Recognition
+
+Not a certification. A volunteer role, recognised by the issuer. The work behind it is on [KyvernoCon Europe 2026](../community/kyvernocon-europe-2026.md).
+
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><img src="../.gitbook/assets/badge-kyvernocon-eu-2026-program-committee.png" alt="KyvernoCon EU 2026 Program Committee" data-size="line"></td><td><strong>KyvernoCon EU 2026 Program Committee</strong></td><td>The Linux Foundation. Subject matter experts selected by the Cloud Native Computing Foundation, who reviewed and rated speaking proposals to select the talks on the agenda.</td><td><a href="https://www.credly.com/badges/365f9813-2f95-4c47-bb0d-bcbfec226a82/public_url">https://www.credly.com/badges/365f9813-2f95-4c47-bb0d-bcbfec226a82/public_url</a></td></tr></tbody></table>
 
 ### In progress
 
