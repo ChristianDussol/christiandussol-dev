@@ -1,14 +1,10 @@
 ---
 description: >-
-  Vertical scaling without the restart, and the guardrails that have to exist
-  before the feature is safe to enable.
+  CPU changed live on a running pod with zero restarts, and the quotas,
+  LimitRanges and Kyverno rules deployed before it.
 ---
 
-# Kubernetes operations
-
-Operational primitives where the feature is simple and the governance is the content.
-
-### Resize: vertical scaling without the restart
+# Resize: vertical scaling without the restart
 
 **What it shows.** CPU changed live on a running pod, 0.5 to 1.5 and back down to 0.3, with zero restarts throughout. Then the part that matters more: quotas, LimitRanges and Kyverno refusing a resize that would have gone too far, and new namespaces getting their quota generated automatically.
 
@@ -20,9 +16,9 @@ _Last validated against Kubernetes 1.33. The feature has evolved since; treat th
 
 → [k8s-pod-resize-demo](https://github.com/christian-dussol-cloud-native/kubernetes/tree/main/demo-features/1.33/k8s-pod-resize-demo)
 
-📄 The writing behind it: In-Place Pod Resize
+📄 The writing behind it: [Vertical scaling without the restart](../../cloud-native/kubernetes/vertical-scaling-without-the-restart.md)
 
-#### What I learned
+## What I learned
 
 Watching CPU change on a running pod with the restart counter staying at zero is genuinely satisfying, and it closes a real gap. Right-sizing used to mean choosing between a bad estimate kept forever and a restart nobody wanted to schedule. Now the estimate can be wrong and corrected, which lowers the cost of getting it wrong in the first place.
 

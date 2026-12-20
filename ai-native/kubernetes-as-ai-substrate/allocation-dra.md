@@ -31,7 +31,7 @@ This is the first floor of the substrate, and the piece where the whole series b
 
 * **Medium article**: [From Counting GPUs to Reasoning About Them: How Kubernetes DRA Powers AI-Native Infrastructure](https://medium.com/@christian.dussol/from-counting-gpus-to-reasoning-about-them-how-kubernetes-dra-powers-ai-native-infrastructure-369cc75a667e)
 * **GitHub**: [dynamic-resource-allocation](https://github.com/christian-dussol-ai-native/dynamic-resource-allocation)
-* **Runnable lab**: [Walking the Prioritized List cascade](../../labs/the-ai-substrate.md)
+* **Runnable lab**: [Walking the Prioritized List cascade](../../labs/the-ai-substrate/)
 
 ### Where the same mechanism went next
 

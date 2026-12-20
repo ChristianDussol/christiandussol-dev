@@ -30,4 +30,4 @@ The Gateway API Inference Extension adds a per-request scheduler to the gateway,
 * **Medium article**: [Why Your Load Balancer Doesn't Understand AI Traffic (and What Fixes It)](https://medium.com/@christian.dussol/why-your-load-balancer-doesnt-understand-ai-traffic-and-what-fixes-it-f446e8a3e3c1)
 * **LinkedIn Pulse**: [Why Your Load Balancer Doesn't Understand AI Traffic](https://www.linkedin.com/pulse/why-your-load-balancer-doesnt-understand-ai-traffic-what-dussol-1njxe/)
 * **GitHub**: [gateway-api-inference-extension](https://github.com/christian-dussol-ai-native/gateway-api-inference-extension)
-* **Runnable lab**: [Model-aware inference routing on Kind](../../labs/the-ai-substrate.md)
+* **Runnable lab**: [Model-aware inference routing on Kind](../../labs/the-ai-substrate/)

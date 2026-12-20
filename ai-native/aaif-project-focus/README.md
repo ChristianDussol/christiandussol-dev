@@ -64,7 +64,7 @@ Making agent behavior predictable and reviewable. The format, then the evidence,
 
 Running a local-first agent against your own tools and models. Where the three building blocks converge.
 
-The builds behind these episodes are runnable today, offline and without a cluster: see [The agentic layer](../../labs/the-agentic-layer.md) in Labs.
+The builds behind these episodes are runnable today, offline and without a cluster: see [The agentic layer](../../labs/the-agentic-layer/) in Labs.
 
 ***
 
