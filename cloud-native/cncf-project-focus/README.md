@@ -1,8 +1,8 @@
 ---
 description: >-
   Hands-on CNCF deep-dives organized by thematic arc: infrastructure,
-  observability, Cloud Native AI infrastructure and platform. Working labs and
-  governance.
+  observability, Cloud Native AI infrastructure, inference and platform. Working
+  labs and governance.
 ---
 
 # CNCF Project Focus
@@ -15,7 +15,7 @@ Each episode pairs a carousel with hands-on labs, my own or the project's offici
 📚 **Series hub on GitHub:** A central index maintained alongside this site, tracking every episode, every arc and every supporting artifact: [CNCF Project Focus Series](https://github.com/christian-dussol-cloud-native/cloud-native-knowledge-hub/blob/main/CNCF-Project-Focus-Series.md)
 {% endhint %}
 
-The series is organized into four arcs.
+The series is organized into five arcs, following the floors of the substrate map from the bottom up.
 
 ## Arc 1: Infrastructure Foundations
 
@@ -43,13 +43,25 @@ Three questions behind running an AI workload on Kubernetes, one per episode: ho
 
 The three compose into one chain: what the workload runs on, how it is fed, and who is allowed in. It is also where the CNCF draws its own line, with the AI Inference and Agentic track at KubeCon separating scheduling and accelerator utilization from model serving and routing.
 
-## Arc 4: Cloud Native AI Platform
+## Arc 4: Cloud Native AI Inference
+
+**Status: next**
+
+The Serving and Routing floors. A classic load balancer treats an LLM request as stateless and uniform, and it is neither: cost varies with prompt and output length, and every model server keeps its KV cache. The arc follows one request, gateway to prefill and decode pods, and asks what a useful token costs at a given time to first token and time per output token.
+
+* Episode 10, llm-d (serving): how do you distribute inference?
+* Episode 11, llm-d (routing): how do you route an inference request?
+* Episode 12, KServe: how do you operate model serving at platform scale?
+
+vLLM (PyTorch Foundation), the Gateway API Inference Extension (a Kubernetes subproject) and agentgateway (AAIF) run across the arc without an episode of their own.
+
+## Arc 5: Cloud Native AI Platform
 
 **Status: planned**
 
-Once the workload fits on the hardware, a different question starts, and it belongs on its own floor: how is a model's lifecycle orchestrated, how is it served, how is an agent executed?
+Above inference, the platform floor splits in two.
 
-* Episode 10, Kubeflow: Model lifecycle on Kubernetes
-* Episode 11, KServe: Model serving at scale
-* Episode 12, KAgent: Agent execution
-* Episode 13, Agent Substrate: Agent execution at scale, closing the arc
+* Agent platform: kagent, then Agent Substrate.
+* ML platform: Kubeflow, where the map opens onto training.
+
+Numbered when the arc starts.
