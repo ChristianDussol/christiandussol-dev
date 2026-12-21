@@ -25,7 +25,10 @@ The China Merchants Bank case study puts it in one line: "when data is not ready
 * **Who needs a cache.** Training datasets, re-read every epoch. Model weights, loaded by every new replica. Checkpoints, read back to evaluate and deploy. Data read once is the case where it depends, because it stays cold unless something preloads it
 * **What Fluid is, in its own words.** "Fluid is an open source Kubernetes-native Distributed Dataset Orchestrator and Accelerator for data-intensive applications, such as big data and AI applications." First commit in July 2020, CNCF Sandbox in April 2021, Incubating since January 2026
 * **What it turns into Kubernetes objects.** Fluid does not replace your storage. It takes a cache engine, Alluxio or JuiceFS among others, and makes it declarable: DECLARE where the data is, CACHE a copy close by, PRELOAD it before the pod starts, PLACE the pod next to it
-* **And what it does not do.** It is not a storage system, and not a cache engine itself. The first read stays cold unless the data is preloaded. The cache is bounded, 4 GiB in the tutorials. And acceleration depends on the runtime, because not every runtime caches
+
+{% hint style="warning" icon="circle-minus" %}
+**And what it does not do.** It is not a storage system, and not a cache engine itself. The first read stays cold unless the data is preloaded. The cache is bounded, 4 GiB in the tutorials. And acceleration depends on the runtime, because not every runtime caches.
+{% endhint %}
 
 ### Four ways to feed a pod
 

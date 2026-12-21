@@ -25,7 +25,10 @@ A distributed AI training job needs all its GPUs at once. By default, Kubernetes
 * **What Kueue is.** "Kueue is a Kubernetes-native queueing and scheduling system that decides when, where and how your training, inference and batch workloads run." It decides when a job starts and on which resources; kube-scheduler picks the node
 * **Admit only when the quota fits.** SUBMIT, QUEUE, ADMIT, RUN: the job waits, suspended, until the quota for all its pods can be reserved at once. And look at where the GPUs are: quota counts GPUs in total, while a pod needs its GPUs on one node
 * **What Volcano is.** "A Kubernetes native system for high-performance workloads." It places a job's pods as one PodGroup, and below the minimum it places none
-* **And what they do not do.** Kueue does not pick the node. Quota is not placement: without topology-aware scheduling, an admitted job can still get stuck. Native gang scheduling is off by default, in beta since Kubernetes v1.37 behind a feature gate. And Volcano only schedules the pods that name it; other pods keep using kube-scheduler
+
+{% hint style="warning" icon="circle-minus" %}
+**And what they do not do.** Kueue does not pick the node. Quota is not placement: without topology-aware scheduling, an admitted job can still get stuck. Native gang scheduling is off by default, in beta since Kubernetes v1.37 behind a feature gate. And Volcano only schedules the pods that name it; other pods keep using kube-scheduler.
+{% endhint %}
 
 ### Three ways to enforce all-or-nothing
 
@@ -49,4 +52,4 @@ Two official quick starts, no GPU needed. The Kueue Quick Start runs a job throu
 
 ### Closing the arc
 
-HAMi shares the GPU, Fluid feeds it, Kueue and Volcano decide who gets in. China Merchants Bank runs Kueue, HAMi and Fluid together in one platform, and its CNCF case study says the gain "cannot be attributed to any single component". Next comes the Cloud Native AI Platform arc: from running jobs to serving models and running agents.
+HAMi shares the GPU, Fluid feeds it, Kueue and Volcano decide who gets in. China Merchants Bank runs Kueue, HAMi and Fluid together in one platform, and its CNCF case study says the gain "cannot be attributed to any single component". Next comes the Cloud Native AI Inference arc: from running jobs to serving and routing models, with agents on the Platform arc after it.
