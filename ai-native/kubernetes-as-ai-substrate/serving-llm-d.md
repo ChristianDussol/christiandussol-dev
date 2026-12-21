@@ -40,7 +40,7 @@ A simulator does not remove the need for hardware. **It changes what you need th
 
 → **Read it**: [Medium](https://medium.com/@christian.dussol/exploring-inference-architecture-without-a-gpu-cluster-concept-brief-49786a876fe9) · [LinkedIn Pulse](https://www.linkedin.com/pulse/exploring-inference-architecture-without-gpu-cluster-concept-dussol-t1w4e/)
 
-→ **Run it**: [Serving: what a simulator lets you learn without a GPU](../../labs/the-ai-substrate/) in Labs
+→ **Run it**: [Serving: what a simulator lets you learn without a GPU](../../labs/the-ai-substrate/blis-serving-simulator.md) in Labs
 
 ***
 
