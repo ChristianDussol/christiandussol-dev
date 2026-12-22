@@ -1,12 +1,12 @@
 ---
 description: >-
   Twelve certifications across cloud, platform, data, security and FinOps, with
-  their credentials, the two in progress, and one recognition badge.
+  their credentials, the three in progress, and one recognition badge.
 ---
 
 # Certifications
 
-Twelve obtained, two in progress. What they are for, and where they stop, is on [How I learn](how-i-learn.md).
+Twelve obtained, three in progress. What they are for, and where they stop, is on [How I learn](how-i-learn.md).
 
 ### Cloud and platform
 
@@ -32,3 +32,4 @@ Not earned yet, so no badge.
 
 * **Certified Kubernetes Application Developer** (CKAD)
 * **Kyverno Certified Associate** (KCA)
+* **AWS Certified Cloud Practitioner** (CLF-C02)
