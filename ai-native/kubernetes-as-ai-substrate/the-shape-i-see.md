@@ -1,12 +1,16 @@
 ---
 description: >-
-  The capstone. Four floors read together, the move they share, and why
-  substrate is the right word rather than platform.
+  The capstone. The move the four floors share, and why substrate is the right
+  word rather than platform.
 ---
 
 # The Shape I See
 
-## The capstone. Four floors, read together
+{% hint style="success" icon="star" %}
+**Read the floors first.** This is the capstone of [Kubernetes as AI Substrate](./), and it assumes the five pieces below it.
+{% endhint %}
+
+## The capstone
 
 Every climb has a moment where you stop, not because you are tired, but because the view has finally become worth turning around for. After four pieces climbing this stack, this is that moment.
 

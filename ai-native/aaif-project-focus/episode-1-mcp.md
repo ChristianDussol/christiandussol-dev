@@ -37,7 +37,7 @@ A server exposing Kubernetes cluster costs from OpenCost to an agent, under leas
 
 ### Part three: what the July 28 revision changed
 
-The build hit a limit in the wrong place. Three days later, the protocol shipped its largest change since launch, and the first under foundation governance. Read separately it looks like six changes. Read together it describes one movement: **the core gets smaller, and most of what leaves it does not disappear. It moves somewhere it can be held.**
+The build hit a limit in the wrong place. Three days later, the protocol shipped its largest change since launch, and the first under foundation governance. The six changes describe one movement: **the core gets smaller, and most of what leaves it does not disappear. It moves somewhere it can be held.**
 
 * **The property was already there.** MCP speaks JSON-RPC 2.0, whose 2010 specification opens by calling itself stateless. The revision is not converging on someone else's standard, it is returning to a property of the thing it was already built on
 * **Six times the core got smaller.** The handshake goes, routing moves to headers, the cache borrows Cache-Control, state becomes an explicit argument, the logging leaves. Even the missing-resource error falls back to the standard JSON-RPC code, which nobody else will write about and which is the whole movement in miniature
