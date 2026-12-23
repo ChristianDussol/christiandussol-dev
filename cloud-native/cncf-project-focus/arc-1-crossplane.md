@@ -12,7 +12,7 @@ Crossplane is the most underrated CNCF project in the platform engineering space
 
 <figure><img src="../../.gitbook/assets/CNCF Project Focus #2 - Crossplane.png" alt="" width="563"><figcaption></figcaption></figure>
 
-### 📎Visual companion
+### 📎 Visual companion
 
 [CNCF Project Focus #2: Crossplane carousel (PDF)](https://github.com/christian-dussol-cloud-native/crossplane/blob/main/carousel/CNCF%20Project%20Focus%20%232%20-%20Crossplane.pdf)
 

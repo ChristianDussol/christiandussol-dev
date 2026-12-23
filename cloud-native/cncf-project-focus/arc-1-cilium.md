@@ -13,7 +13,7 @@ eBPF is the technology that quietly rewrote the Kubernetes networking layer. Thi
 
 <figure><img src="../../.gitbook/assets/1.png" alt="" width="563"><figcaption></figcaption></figure>
 
-### 📎Visual companion
+### 📎 Visual companion
 
 [CNCF Project Focus #3: Cilium carousel (PDF)](https://github.com/christian-dussol-cloud-native/cilium/blob/main/carousel/CNCF%20Project%20Focus%20%233%20-%20Cilium.pdf)
 

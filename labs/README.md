@@ -10,11 +10,11 @@ The article is the explanation. The repository is the proof. This page is the pr
 
 Each lab exists to answer a question I could not answer by reading. They are not installation tutorials, and they are not demos of a happy path. Every one of them is built to make a specific mechanism observable: what the scheduler decides, what the policy refuses, what the audit trail records.
 
-## In this section
+### In this section
 
 <table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-cubes" style="color:$primary;">:cubes:</i></h3></td><td><strong>Infrastructure foundations</strong></td><td>Serverless economics with Knative, a universal control plane with Crossplane, eBPF networking and PCI-DSS segmentation with Cilium.</td><td><a href="infrastructure-foundations/">infrastructure-foundations</a></td></tr><tr><td><h3><i class="fa-eye" style="color:$primary;">:eye:</i></h3></td><td><strong>Observability</strong></td><td>Cost attribution with Prometheus, a unified telemetry pipeline with OpenTelemetry, and service mesh telemetry with Istio. The first two make the same point, that what you can observe is decided at admission. The third asks what is left when nobody enforced anything.</td><td><a href="observability/">observability</a></td></tr><tr><td><h3><i class="fa-microchip" style="color:$primary;">:microchip:</i></h3></td><td><strong>The AI substrate</strong></td><td>GPU tier fallback with DRA, a CPU-only serving simulator with BLIS, and model-aware inference routing with GAIE. Simulated hardware, real scheduling and routing decisions.</td><td><a href="the-ai-substrate/">the-ai-substrate</a></td></tr><tr><td><h3><i class="fa-robot" style="color:$primary;">:robot:</i></h3></td><td><strong>The agentic layer</strong></td><td>A governed MCP server exposing cost data under least privilege, and three composable Kyverno Skills.</td><td><a href="the-agentic-layer/">the-agentic-layer</a></td></tr><tr><td><h3><i class="fa-gears" style="color:$primary;">:gears:</i></h3></td><td><strong>Kubernetes operations</strong></td><td>In-place pod resize, and the guardrails that have to exist before you enable it.</td><td><a href="kubernetes-operations/">kubernetes-operations</a></td></tr></tbody></table>
 
-## The argument that runs through all of them
+### The argument that runs through all of them
 
 Governance conditions measurement. Not the other way round.
 
@@ -24,7 +24,7 @@ That constraint is not a compliance overhead bolted on afterwards. It is what ma
 
 Two labs take the opposite case, and that is why they earn their place. The service mesh lab asks what you can still observe when nobody enforced anything. The serving simulator has no admission layer at all, and its question is where simulation stops being evidence.
 
-## Reproducible on purpose
+### Reproducible on purpose
 
 The expensive parts of this stack are easy to write about and hard to verify. Most people reading about GPU allocation or inference routing do not have a GPU cluster to test the claim on, so they have to take the author's word for it.
 

@@ -12,17 +12,17 @@ The first episode of the CNCF Project Focus series examines Knative as a serverl
 
 <figure><img src="../../.gitbook/assets/1 (7).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## 📎Visual companion
+### 📎 Visual companion
 
 [CNCF Project Focus #1: Knative carousel (PDF)](https://github.com/christian-dussol-cloud-native/knative/blob/main/carousel/CNCF%20Project%20Focus%20%231%20-%20Knative.pdf)
 
-## What the episode covers
+### What the episode covers
 
 * The Knative architecture and why it is not just "another FaaS"
 * Scale-to-zero as a FinOps lever and the cold-start trade-off
 * Kyverno policies to enforce responsible serverless usage
 * When Knative is the right answer and when it is not
 
-## Read the deep-dive
+### Read the deep-dive
 
 <table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>Knative: stop paying for idle Kubernetes pods</td><td><a href="https://medium.com/@christian.dussol/knative-stop-paying-for-idle-kubernetes-pods-ac5e6ec350fa">https://medium.com/@christian.dussol/knative-stop-paying-for-idle-kubernetes-pods-ac5e6ec350fa</a></td></tr><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub lab</strong></td><td>christian-dussol-cloud-native/knative</td><td><a href="https://github.com/christian-dussol-cloud-native/knative">https://github.com/christian-dussol-cloud-native/knative</a></td></tr><tr><td><h3><i class="fa-flask" style="color:$info;">:flask:</i></h3></td><td><strong>Runnable lab</strong></td><td>Serverless: scale-to-zero economics with Knative</td><td><a href="../../labs/infrastructure-foundations/knative-scale-to-zero.md">knative-scale-to-zero.md</a></td></tr></tbody></table>

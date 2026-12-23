@@ -12,7 +12,7 @@ OpenTelemetry is the vendor-neutral bet that won. This episode covers the Collec
 
 <figure><img src="../../.gitbook/assets/1 (2).png" alt="" width="563"><figcaption></figcaption></figure>
 
-### 📎Visual companion
+### 📎 Visual companion
 
 [CNCF Project Focus #5: OpenTelemetry carousel (PDF)](https://github.com/christian-dussol-cloud-native/opentelemetry/blob/main/carousel/CNCF%20Project%20Focus%20%235%20-%20OpenTelemetry.pdf)
 

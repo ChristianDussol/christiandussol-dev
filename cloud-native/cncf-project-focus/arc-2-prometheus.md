@@ -13,7 +13,7 @@ The first episode of Arc 2 treats Prometheus not as a monitoring tool but as the
 
 <figure><img src="../../.gitbook/assets/1 (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
-### 📎Visual companion
+### 📎 Visual companion
 
 [CNCF Project Focus #4: Prometheus carousel (PDF)](https://github.com/christian-dussol-cloud-native/prometheus/blob/main/carousel/CNCF%20Project%20Focus%20%234%20-%20Prometheus.pdf)
 

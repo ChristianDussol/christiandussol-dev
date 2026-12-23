@@ -16,7 +16,7 @@ A service mesh moves that layer out of the application. **The app keeps business
 
 <figure><img src="../../.gitbook/assets/1 (12).png" alt=""><figcaption></figcaption></figure>
 
-### 📎Visual companion
+### 📎 Visual companion
 
 [CNCF Project Focus #6: Istio carousel (PDF)](https://github.com/christian-dussol-cloud-native/istio/blob/main/carousel/CNCF%20Project%20Focus%20%236%20-%20Istio.pdf)
 

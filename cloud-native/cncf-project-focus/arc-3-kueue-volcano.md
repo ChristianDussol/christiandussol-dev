@@ -13,7 +13,7 @@ The arc's third question: when is a workload admitted?
 
 A distributed AI training job needs all its GPUs at once. By default, Kubernetes places pods one at a time. Two jobs, 8 GPUs: each holds 4 and waits for 4 more, and both can wait forever. From the Kueue documentation: "two such jobs can deadlock by each holding a fraction of the resources the other needs."
 
-![](<../../.gitbook/assets/CNCF Project Focus - Kueue Volcano.png>)
+<figure><img src="../../.gitbook/assets/CNCF Project Focus - Kueue Volcano.png" alt=""><figcaption></figcaption></figure>
 
 ### 📎 Visual companion
 
