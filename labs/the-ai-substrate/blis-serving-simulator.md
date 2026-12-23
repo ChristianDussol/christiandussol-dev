@@ -20,7 +20,9 @@ The grid underneath is what makes it more than a tutorial. Every mechanism gets 
 
 ## What I learned
 
+{% hint style="warning" icon="circle-minus" %}
 The third level is mostly out of reach on a CPU, and saying so is the lab. BLIS publishes a calibration scope, 7 to 9% median error over 36 validation experiments on H100, A100 and L40S. Outside that scope fidelity is unknown, and no amount of CPU experimentation will establish it. That is a limit to state, not one to work around.
+{% endhint %}
 
 Writing the expectation down before running is the only part of the method I would call non-negotiable. The gap between what you predicted and what the simulator printed is the whole lesson, and it evaporates the moment you reconstruct it afterwards. Especially when the prediction was wrong.
 

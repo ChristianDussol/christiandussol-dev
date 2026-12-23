@@ -26,6 +26,8 @@ InferenceObjective is the piece I did not expect to care about most. Priority be
 
 And the existence of a vLLM simulator is quietly a gift to the ecosystem. Learning a control plane without paying for the data plane is what makes this floor approachable at all.
 
+{% hint style="warning" icon="circle-minus" %}
 The simulator cannot demonstrate the reason GAIE exists. Smarter routing that cuts latency and lifts GPU utilisation is precisely what a fake backend under no real load cannot show. This lab proves the plumbing works; whether the intelligence pays off is a question only a GPU cluster under load can answer. That is the honest line between what I tested and what I read.
+{% endhint %}
 
 The operational reality of beta software also stopped being abstract: a `gateway-channel` conflict in cloud-provider-kind cost real time, and no quickstart warns about it.

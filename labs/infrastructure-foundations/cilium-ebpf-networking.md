@@ -25,4 +25,6 @@ L7 policy is the capability I underestimated. Allowing GET on a payment API whil
 
 Generating the default-deny policy when a namespace is created, rather than asking a team to apply one, is the difference between a secure default and a security control that depends on memory. It is the version that survives turnover.
 
+{% hint style="warning" icon="circle-minus" %}
 One correction I owe the reader. The performance comparison in the repository, iptables against eBPF, reports orders of magnitude that circulate widely in this ecosystem. They are not measurements I took, and I should have said so when I wrote them. They are directionally useful for framing the argument and they should not be cited as data.
+{% endhint %}

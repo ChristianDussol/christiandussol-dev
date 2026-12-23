@@ -28,4 +28,6 @@ Read-only by construction beats read-only by instruction. A boundary that lives 
 
 Keeping governance behind a swappable interface mattered more than the implementation behind it. Today the rules are Python. Tomorrow a Kyverno or OPA engine could replace them without touching the service or the protocol layer. The policy engine is an implementation detail; the fact that a decision happens before the data is read is not.
 
+{% hint style="warning" icon="circle-minus" %}
 And the limitation taught me the most. The budget counter is process-local, so behind a load balancer with several instances the effective limit becomes a multiple of the configured one. Before the July 2026 stateless revision, a remote server could lean on sticky sessions, so a client kept returning to the same instance and the per-process counter held together by accident. With any request now free to reach any instance, that counter stops being a footnote and becomes a visible gap. **The revision did not create the limitation and does not fix it. It removed what used to mask it.**
+{% endhint %}
