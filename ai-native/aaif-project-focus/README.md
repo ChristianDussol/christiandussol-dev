@@ -52,17 +52,7 @@ Concretely: an agent permitted to read positions but never to place an order. An
 
 Project by project, with a working build at each step rather than a description.
 
-#### [Episode 1: MCP](episode-1-mcp.md)
-
-Wiring an agent to a system you cannot afford to get wrong. The connection layer, made concrete: a governed server built on live cost data, and what the July 28 revision moved.
-
-#### [Episode 2: AGENTS.md](episode-2-agents-md.md)
-
-Making agent behavior predictable and reviewable. The format, then the evidence, which turns out not to be uniform.
-
-#### [Episode 3: goose](episode-3-goose.md)
-
-Running a local-first agent against your own tools and models. Where the three building blocks converge.
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-plug" style="color:$primary;">:plug:</i></h3></td><td><strong>Episode 1: MCP</strong></td><td>Wiring an agent to a system you cannot afford to get wrong. The connection layer, made concrete: a governed server built on live cost data, and what the July 28 revision moved.</td><td><a href="episode-1-mcp.md">episode-1-mcp.md</a></td></tr><tr><td><h3><i class="fa-file-lines" style="color:$primary;">:file-lines:</i></h3></td><td><strong>Episode 2: AGENTS.md</strong></td><td>Making agent behavior predictable and reviewable. The format, then the evidence, which turns out not to be uniform.</td><td><a href="episode-2-agents-md.md">episode-2-agents-md.md</a></td></tr><tr><td><h3><i class="fa-terminal" style="color:$primary;">:terminal:</i></h3></td><td><strong>Episode 3: goose</strong></td><td>Running a local-first agent against your own tools and models. Where the three building blocks converge.</td><td><a href="episode-3-goose.md">episode-3-goose.md</a></td></tr></tbody></table>
 
 The builds behind these episodes are runnable today, offline and without a cluster: see [The agentic layer](../../labs/the-agentic-layer/) in Labs.
 
