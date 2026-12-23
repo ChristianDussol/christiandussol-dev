@@ -23,4 +23,4 @@ In-place pod resize removes that constraint. It is a genuinely useful capability
 
 * **Medium article**: [Kubernetes 1.33: How In-Place Pod Resize Brings Significant Improvement to Vertical Scaling](https://medium.com/@christian.dussol/kubernetes-1-33-how-in-place-pod-resize-brings-significant-improvement-to-vertical-scaling-7a2da0380b7d)
 * **Hands-on demo and tutorial**: [k8s-pod-resize-demo](https://github.com/christian-dussol-cloud-native/kubernetes/tree/main/demo-features/1.33/k8s-pod-resize-demo)
-* **Runnable lab**: [Vertical scaling without the restart](../../labs/kubernetes-operations/)
+* **Runnable lab**: [Vertical scaling without the restart](../../labs/kubernetes-operations/in-place-pod-resize.md)

@@ -33,7 +33,7 @@ A server exposing Kubernetes cluster costs from OpenCost to an agent, under leas
 
 📎 **See it**: [AAIF Project Focus: MCP carousel (PDF)](https://github.com/christian-dussol-ai-native/model-context-protocol/blob/main/carousel/aaif-project-focus-mcp.pdf)
 
-→ **Run it**: [model-context-protocol](https://github.com/christian-dussol-ai-native/model-context-protocol) on GitHub, and [The agentic layer](../../labs/the-agentic-layer/) in Labs
+→ **Run it**: [model-context-protocol](https://github.com/christian-dussol-ai-native/model-context-protocol) on GitHub, and [a governed MCP server](../../labs/the-agentic-layer/governed-mcp-server.md) in Labs
 
 ### Part three: what the July 28 revision changed
 
