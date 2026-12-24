@@ -15,13 +15,13 @@ I've spent more than two decades in financial services technology. The last seve
 
 Bridging the two is the work I find most interesting. It requires holding two competing values at once: speed and stability, abstraction and accountability, innovation and audit. Most of what I write here comes from trying to live in that tension productively.
 
-I'm Director of Engineering at Teciem, leading cloud and platform engineering. Outside that role, I serve on the KyvernoCon Europe 2026 Program Committee and contribute to the CNCF community.
+I'm Director of Engineering in financial services, leading cloud and platform engineering. Outside that role I contribute to the CNCF community through programme committees, CFP review and a technical review panel. The [Community](community/) page has the roles and the dates.
 
 ### Why I write
 
 I started writing because I wanted to make sense of what I was building. Internal documentation was never enough: it captured decisions, but not the reasoning that produced them. Writing publicly forced me to be honest about what I actually understood versus what I was just nodding along to.
 
-What started as personal clarification became a public corpus. The CNCF Project Focus series, the Skills series, the FinOps deep-dives, they all share the same underlying question: how does this technology actually behave when you deploy it in a regulated, cost-conscious environment with real users and real constraints? That's the angle I find most absent in the cloud-native discourse, and the one I try to fill.
+What started as personal clarification became a public corpus. The CNCF Project Focus series, the Skills series, the FinOps writing, they all share the same underlying question: how does this technology actually behave when you deploy it in a regulated, cost-conscious environment with real users and real constraints? That's the angle I find most absent in the cloud-native discourse, and the one I try to fill.
 
 I write in English because that's where my technical community lives. I publish on Medium, LinkedIn, and GitHub because that's where engineers discuss this work. This site is the index: the canonical place where everything comes together.
 
@@ -31,11 +31,11 @@ A few principles, less as slogans than as constraints I impose on myself.
 
 **Substance over hype.** I don't write opinion pieces about technologies I haven't deployed. I don't claim "first ever" or quote fabricated statistics. If I'm uncertain about something, I say so. The cloud-native community has too much marketing dressed as engineering. I'd rather publish one careful article than ten breathless ones.
 
-**Build before talking.** Every series I publish starts with running code, applied policies, tested artifacts. The repo on GitHub is the proof. The article is the explanation. Reverse that order and you produce theory dressed as practice, which is exactly what the field doesn't need more of.
+**Build before talking.** Every series I publish starts with running code, applied policies, tested artifacts. The repo on GitHub is the proof: the [Knowledge Hub](knowledge-hub.md) indexes all of them, and the [Labs](labs/) are the ones you can run yourself. The article is the explanation. Reverse that order and you produce theory dressed as practice, which is exactly what the field doesn't need more of.
 
-**Discipline over speed.** I've published on a sustained cadence since September 2025. Not because volume matters, but because consistency is what compounds. A single post is a moment; a sustained corpus is a position.
+**Publication is gated on terrain.** A piece ships when there is something real behind it.
 
-**AI as amplifier, not substitute.** I work with AI tools, Claude Code primarily, but I treat AI as an amplifier of judgment, not a replacement for it. Every Skill I build, every article I publish, encodes expertise I've actually earned. Packaging knowledge you wish you had, rather than knowledge you've lived, produces confident mistakes at scale. I try not to make that mistake.
+**AI amplifies judgment.** I work with AI tools, Claude Code primarily, and what they amplify is judgment I already have. Every Skill I build, every article I publish, encodes expertise I've actually earned. Packaging knowledge you wish you had, rather than knowledge you've lived, produces confident mistakes at scale. I try not to make that mistake.
 
 ### What I'm working toward
 
@@ -51,4 +51,6 @@ If any of this resonates, if you're building at the same intersection, or thinki
 
 ***
 
-_Reach me on_ [_LinkedIn_](https://linkedin.com/in/christiandussol) _or through the_ [_GitHub repos_](https://github.com/christian-dussol-cloud-native) _linked across this site._
+### Find me
+
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-linkedin" style="color:$primary;">:linkedin:</i></h3></td><td><strong>LinkedIn</strong></td><td>Where the posts and the carousels go out, and where most of the conversation happens.</td><td><a href="https://linkedin.com/in/christiandussol">https://linkedin.com/in/christiandussol</a></td></tr><tr><td><h3><i class="fa-github" style="color:$primary;">:github:</i></h3></td><td><strong>GitHub</strong></td><td>The code behind the writing, across three organizations.</td><td><a href="https://github.com/ChristianDussol">https://github.com/ChristianDussol</a></td></tr></tbody></table>
