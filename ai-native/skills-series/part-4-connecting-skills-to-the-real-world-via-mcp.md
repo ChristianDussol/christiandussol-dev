@@ -10,7 +10,7 @@ description: >-
 
 Generation and composition happen inside the model. The fourth part takes Skills outside, into the world where data lives. A FinOps Skill pulls real cost data via the Model Context Protocol, analyzes it against governance thresholds, and triggers actions through the policy generator and auditor built earlier in the series.
 
-<figure><img src="../../.gitbook/assets/1 (6).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1 (6).png" alt="From Prompts to Packages, part 4 title card: connecting Skills to the real world, FinOps governance with MCP and OpenCost" width="563"><figcaption></figcaption></figure>
 
 ### What the article covers
 

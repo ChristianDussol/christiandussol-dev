@@ -4,11 +4,11 @@ description: >-
   parallel. Not competing, and no longer separate movements.
 ---
 
-# One Stack, Two foundations
+# One Stack, Two Foundations
 
 ## The agentic floor: where agents live, and who governs it
 
-<figure><img src="../../.gitbook/assets/Field Note Cover Landscape.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Field Note Cover Landscape.png" alt="Field note cover: two overlapping circles, the AAIF above with the agent protocols MCP, AGENTS.md, goose and agentgateway, the CNCF below with the infrastructure projects DRA, llm-d, KServe and GAIE, meeting in a lens marked convergence. Complementary rather than competing: agentic AI and cloud-native infrastructure are converging on the same layer"><figcaption></figcaption></figure>
 
 The top floor of the substrate is where agents live: how they connect to tools and data, how they are identified, how they are secured.
 

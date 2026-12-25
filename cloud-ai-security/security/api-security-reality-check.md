@@ -12,7 +12,7 @@ You can spend weeks implementing zero-trust architecture, then deploy an API tha
 
 This piece came out of a proactive security review on a financial product, where the classic API1 pattern turned up: URL parameter manipulation leading to unauthorized data access. Not exotic. Not sophisticated. Just the vulnerability that sits at number one on the OWASP list, year after year, because it keeps working.
 
-<figure><img src="../../.gitbook/assets/OWASP API Security Top 10.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/OWASP API Security Top 10.png" alt="Carousel title card: OWASP API Security Top 10" width="563"><figcaption></figcaption></figure>
 
 ### 📎 Visual companion
 

@@ -8,7 +8,7 @@ description: >-
 
 ## How a serving-layer optimization became a line on the AI bill
 
-<figure><img src="../../.gitbook/assets/Cover - Meter and Machine.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Cover - Meter and Machine.png" alt="Field note cover: the machine, serving infrastructure, at the top; the meter, FinOps billing, at the bottom; and the token between them. One object, one floor apart: a serving-layer optimisation and a line on the AI bill turn out to be the same thing seen from two sides"><figcaption></figcaption></figure>
 
 FinOps X 2026 opened on its central claim: the token is the atomic unit of AI value. A discipline built to extract value from every dollar of cloud spend is reorienting around the economics of tokens.
 

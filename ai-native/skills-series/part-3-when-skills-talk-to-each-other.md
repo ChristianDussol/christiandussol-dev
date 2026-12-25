@@ -12,7 +12,7 @@ The third part is the climax of the first half of the series. It introduces a se
 
 This is the moment Skills stop being tools and become an ecosystem.
 
-<figure><img src="../../.gitbook/assets/1 (5).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1 (5).png" alt="From Prompts to Packages, part 3 title card: when Skills talk to each other, the Kyverno policy auditor and how it calls the generator" width="563"><figcaption></figcaption></figure>
 
 ### What the article covers
 

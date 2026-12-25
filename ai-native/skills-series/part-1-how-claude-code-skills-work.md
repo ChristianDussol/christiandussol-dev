@@ -11,9 +11,7 @@ description: >-
 
 The first part of the series sits at Layer 4 of the four-layer framework of AI agents (Foundation, Capabilities, MCP, Skills). It explains what makes Skills different from prompts, scripts, or plugins, and why the format matters.
 
-
-
-<figure><img src="../../.gitbook/assets/1 (3).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1 (3).png" alt="From Prompts to Packages, part 1 title card: how Claude Code Skills work" width="563"><figcaption></figcaption></figure>
 
 ### What the article covers
 

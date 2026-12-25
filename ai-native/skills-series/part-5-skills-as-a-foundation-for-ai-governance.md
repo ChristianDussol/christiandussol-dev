@@ -10,7 +10,7 @@ description: >-
 
 Three months, three composable Skills, one MCP server, one governance workflow. This closing part is a retrospective rather than a tutorial: what I learned about Skills, about composition, about MCP, and about how I work with AI now. The series wasn't really about Claude Code Skills. It was about what comes next for people who care about how systems get built.
 
-<figure><img src="../../.gitbook/assets/Claude Code Skills Synthesis.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Claude Code Skills Synthesis.png" alt="From Prompts to Packages, final part title card: what I learned building AI Skills, a retrospective" width="563"><figcaption></figcaption></figure>
 
 ### What the article covers
 

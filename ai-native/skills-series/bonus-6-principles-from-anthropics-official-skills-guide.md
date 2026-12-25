@@ -10,7 +10,7 @@ description: >-
 
 Part 2 showed the result. This bonus episode shows how I got there. Anthropic published a complete guide for building Skills, and I followed it closely while building `kyverno-policy-generator`. Six principles shaped every design decision. Some were intuitive. Others changed my approach fundamentally. They apply to any Skill, not just this Kyverno use case.
 
-<figure><img src="../../.gitbook/assets/1 (8).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1 (8).png" alt="From Prompts to Packages, bonus title card: six principles from Anthropic&#x27;s official Skills guide, and what I learned building a Claude Code Skill" width="563"><figcaption></figcaption></figure>
 
 ### What the article covers
 

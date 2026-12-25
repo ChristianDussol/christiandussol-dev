@@ -10,7 +10,7 @@ description: >-
 
 The second part documents the construction of a working Skill from zero. The `kyverno-policy-generator` takes a natural-language intent and produces a tested, validated Kyverno ClusterPolicy with the right match blocks, validation rules, and failure actions.
 
-<figure><img src="../../.gitbook/assets/1 (4).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1 (4).png" alt="From Prompts to Packages, part 2 title card: building a real Skill, the Kyverno policy generator for Kubernetes governance" width="563"><figcaption></figcaption></figure>
 
 ### What the article covers
 
