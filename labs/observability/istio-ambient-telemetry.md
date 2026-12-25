@@ -14,9 +14,7 @@ The previous two labs make observability possible by enforcing it at admission. 
 
 **What it needs.** kind, kubectl, istioctl and the Prometheus addon that ships with Istio. No cloud account.
 
-→ [istio-ambient-lab](https://github.com/christian-dussol-cloud-native/istio/tree/main/istio-ambient-lab)
-
-📄 The writing behind it: [Episode 6: Istio](../../cloud-native/cncf-project-focus/arc-2-istio.md)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>Understanding Istio: a hands-on introduction to the service mesh</td><td><a href="https://medium.com/@christian.dussol/understanding-istio-a-hands-on-introduction-to-the-service-mesh-04b162b83480">https://medium.com/@christian.dussol/understanding-istio-a-hands-on-introduction-to-the-service-mesh-04b162b83480</a></td></tr><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub lab</strong></td><td>istio-ambient-lab</td><td><a href="https://github.com/christian-dussol-cloud-native/istio/tree/main/istio-ambient-lab">https://github.com/christian-dussol-cloud-native/istio/tree/main/istio-ambient-lab</a></td></tr><tr><td><h3><i class="fa-file-lines" style="color:$info;">:file-lines:</i></h3></td><td><strong>The writing behind it</strong></td><td>Episode 6: Istio</td><td><a href="../../cloud-native/cncf-project-focus/arc-2-istio.md">arc-2-istio.md</a></td></tr></tbody></table>
 
 ## What I learned
 

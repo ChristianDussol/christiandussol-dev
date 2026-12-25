@@ -14,9 +14,7 @@ The InferenceObjective is the part worth dwelling on from a regulated seat. Prio
 
 **What it needs.** Kind, cloud-provider-kind, Helm and curl. No GPU, no cloud.
 
-→ [gateway-api-inference-extension](https://github.com/christian-dussol-ai-native/gateway-api-inference-extension)
-
-📄 The writing behind it: [Routing: Gateway API Inference Extension](../../ai-native/kubernetes-as-ai-substrate/routing-gateway-api-inference-extension.md)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>Why Your Load Balancer Doesn't Understand AI Traffic (and What Fixes It)</td><td><a href="https://medium.com/@christian.dussol/why-your-load-balancer-doesnt-understand-ai-traffic-and-what-fixes-it-f446e8a3e3c1">https://medium.com/@christian.dussol/why-your-load-balancer-doesnt-understand-ai-traffic-and-what-fixes-it-f446e8a3e3c1</a></td></tr><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub lab</strong></td><td>gateway-api-inference-extension</td><td><a href="https://github.com/christian-dussol-ai-native/gateway-api-inference-extension">https://github.com/christian-dussol-ai-native/gateway-api-inference-extension</a></td></tr><tr><td><h3><i class="fa-file-lines" style="color:$info;">:file-lines:</i></h3></td><td><strong>The writing behind it</strong></td><td>Routing: Gateway API Inference Extension</td><td><a href="../../ai-native/kubernetes-as-ai-substrate/routing-gateway-api-inference-extension.md">routing-gateway-api-inference-extension.md</a></td></tr></tbody></table>
 
 ## What I learned
 

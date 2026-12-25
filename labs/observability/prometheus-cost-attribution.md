@@ -12,9 +12,7 @@ The argument sits in the loop. Kyverno enforces resource limits and cost labels 
 
 **What it needs.** A local cluster (Minikube, kind or k3d), 4 CPU and 8 GB. Nothing else.
 
-→ [prometheus-first-sample](https://github.com/christian-dussol-cloud-native/prometheus/tree/main/prometheus-first-sample)
-
-📄 The writing behind it: [Episode 4: Prometheus](../../cloud-native/cncf-project-focus/arc-2-prometheus.md)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>Prometheus: not just monitoring, the foundation of every cost decision you'll make</td><td><a href="https://medium.com/@christian.dussol/prometheus-not-just-monitoring-the-foundation-of-every-cost-decision-youll-make-50ae3c2c0beb">https://medium.com/@christian.dussol/prometheus-not-just-monitoring-the-foundation-of-every-cost-decision-youll-make-50ae3c2c0beb</a></td></tr><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub lab</strong></td><td>prometheus-first-sample</td><td><a href="https://github.com/christian-dussol-cloud-native/prometheus/tree/main/prometheus-first-sample">https://github.com/christian-dussol-cloud-native/prometheus/tree/main/prometheus-first-sample</a></td></tr><tr><td><h3><i class="fa-file-lines" style="color:$info;">:file-lines:</i></h3></td><td><strong>The writing behind it</strong></td><td>Episode 4: Prometheus</td><td><a href="../../cloud-native/cncf-project-focus/arc-2-prometheus.md">arc-2-prometheus.md</a></td></tr></tbody></table>
 
 ## What I learned
 

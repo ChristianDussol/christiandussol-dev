@@ -14,9 +14,7 @@ A Skill does not make the model smarter. It makes it disciplined.
 
 **What it needs.** Claude Code and Python. The full FinOps loop adds Minikube and OpenCost, with setup scripts included.
 
-→ [kyverno/skills](https://github.com/christian-dussol-cloud-native/kyverno/tree/main/skills)
-
-📄 The writing behind it: [From Prompts to Packages](../../ai-native/skills-series/)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub lab</strong></td><td>kyverno/skills</td><td><a href="https://github.com/christian-dussol-cloud-native/kyverno/tree/main/skills">https://github.com/christian-dussol-cloud-native/kyverno/tree/main/skills</a></td></tr><tr><td><h3><i class="fa-file-lines" style="color:$info;">:file-lines:</i></h3></td><td><strong>The writing behind it</strong></td><td>From Prompts to Packages</td><td><a href="../../ai-native/skills-series/">skills-series</a></td></tr></tbody></table>
 
 ## What I learned
 

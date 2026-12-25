@@ -13,9 +13,7 @@ What sets this one apart is what it refuses to claim. A section on when **not** 
 
 **What it needs.** Minikube and kubectl. Nothing else.
 
-→ [knative-cost-optimization](https://github.com/christian-dussol-cloud-native/knative/tree/main/knative-cost-optimization)
-
-📄 The writing behind it: [Episode 1: Knative](../../cloud-native/cncf-project-focus/arc-1-knative.md)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>Knative: stop paying for idle Kubernetes pods</td><td><a href="https://medium.com/@christian.dussol/knative-stop-paying-for-idle-kubernetes-pods-ac5e6ec350fa">https://medium.com/@christian.dussol/knative-stop-paying-for-idle-kubernetes-pods-ac5e6ec350fa</a></td></tr><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub lab</strong></td><td>knative-cost-optimization</td><td><a href="https://github.com/christian-dussol-cloud-native/knative/tree/main/knative-cost-optimization">https://github.com/christian-dussol-cloud-native/knative/tree/main/knative-cost-optimization</a></td></tr><tr><td><h3><i class="fa-file-lines" style="color:$info;">:file-lines:</i></h3></td><td><strong>The writing behind it</strong></td><td>Episode 1: Knative</td><td><a href="../../cloud-native/cncf-project-focus/arc-1-knative.md">arc-1-knative.md</a></td></tr></tbody></table>
 
 ## What I learned
 

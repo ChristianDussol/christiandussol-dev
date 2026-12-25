@@ -14,9 +14,9 @@ The grid underneath is what makes it more than a tutorial. Every mechanism gets 
 
 **What it needs.** Go 1.24, jq, about 2 GB of disk. Runs in seconds on a laptop. No GPU, and that is the point.
 
-→ [blackbox-inference-simulator](https://github.com/christian-dussol-ai-native/blackbox-inference-simulator)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>Exploring inference architecture without a GPU cluster (concept brief)</td><td><a href="https://medium.com/@christian.dussol/exploring-inference-architecture-without-a-gpu-cluster-concept-brief-49786a876fe9">https://medium.com/@christian.dussol/exploring-inference-architecture-without-a-gpu-cluster-concept-brief-49786a876fe9</a></td></tr><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub lab</strong></td><td>blackbox-inference-simulator</td><td><a href="https://github.com/christian-dussol-ai-native/blackbox-inference-simulator">https://github.com/christian-dussol-ai-native/blackbox-inference-simulator</a></td></tr><tr><td><h3><i class="fa-file-lines" style="color:$info;">:file-lines:</i></h3></td><td><strong>The writing behind it</strong></td><td>Serving: llm-d</td><td><a href="../../ai-native/kubernetes-as-ai-substrate/serving-llm-d.md">serving-llm-d.md</a></td></tr></tbody></table>
 
-📄 The writing behind it: [Serving: llm-d](../../ai-native/kubernetes-as-ai-substrate/serving-llm-d.md), part two · [Medium](https://medium.com/@christian.dussol/exploring-inference-architecture-without-a-gpu-cluster-concept-brief-49786a876fe9) · [LinkedIn Pulse](https://www.linkedin.com/pulse/exploring-inference-architecture-without-gpu-cluster-concept-dussol-t1w4e/)
+Also on [LinkedIn Pulse](https://www.linkedin.com/pulse/exploring-inference-architecture-without-gpu-cluster-concept-dussol-t1w4e/).
 
 ## What I learned
 

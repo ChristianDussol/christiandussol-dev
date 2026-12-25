@@ -13,9 +13,7 @@ The governance step is where it earns its place. The Kyverno policy sits on the 
 
 **What it needs.** Minikube, plus a cloud account. The repo documents AWS Free Tier setup step by step.
 
-→ [crossplane-first-sample](https://github.com/christian-dussol-cloud-native/crossplane/tree/main/crossplane-first-sample)
-
-📄 The writing behind it: [Episode 2: Crossplane](../../cloud-native/cncf-project-focus/arc-1-crossplane.md)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>From Terraform to Crossplane, in AWS in Plain English</td><td><a href="https://aws.plainenglish.io/from-terraform-to-crossplane-exploring-multi-cloud-infrastructure-management-7dd65f3a81c7">https://aws.plainenglish.io/from-terraform-to-crossplane-exploring-multi-cloud-infrastructure-management-7dd65f3a81c7</a></td></tr><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub lab</strong></td><td>crossplane-first-sample</td><td><a href="https://github.com/christian-dussol-cloud-native/crossplane/tree/main/crossplane-first-sample">https://github.com/christian-dussol-cloud-native/crossplane/tree/main/crossplane-first-sample</a></td></tr><tr><td><h3><i class="fa-file-lines" style="color:$info;">:file-lines:</i></h3></td><td><strong>The writing behind it</strong></td><td>Episode 2: Crossplane</td><td><a href="../../cloud-native/cncf-project-focus/arc-1-crossplane.md">arc-1-crossplane.md</a></td></tr></tbody></table>
 
 ## What I learned
 

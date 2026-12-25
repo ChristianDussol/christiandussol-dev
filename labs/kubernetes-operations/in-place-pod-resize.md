@@ -14,9 +14,7 @@ The README states the risk plainly rather than selling the feature. Anyone with 
 
 _Last validated against Kubernetes 1.33. The feature has evolved since; treat the lab as a snapshot of that release._
 
-→ [k8s-pod-resize-demo](https://github.com/christian-dussol-cloud-native/kubernetes/tree/main/demo-features/1.33/k8s-pod-resize-demo)
-
-📄 The writing behind it: [Vertical scaling without the restart](../../cloud-native/kubernetes/vertical-scaling-without-the-restart.md)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>Kubernetes 1.33: How In-Place Pod Resize Brings Significant Improvement to Vertical Scaling</td><td><a href="https://medium.com/@christian.dussol/kubernetes-1-33-how-in-place-pod-resize-brings-significant-improvement-to-vertical-scaling-7a2da0380b7d">https://medium.com/@christian.dussol/kubernetes-1-33-how-in-place-pod-resize-brings-significant-improvement-to-vertical-scaling-7a2da0380b7d</a></td></tr><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub lab</strong></td><td>k8s-pod-resize-demo</td><td><a href="https://github.com/christian-dussol-cloud-native/kubernetes/tree/main/demo-features/1.33/k8s-pod-resize-demo">https://github.com/christian-dussol-cloud-native/kubernetes/tree/main/demo-features/1.33/k8s-pod-resize-demo</a></td></tr><tr><td><h3><i class="fa-file-lines" style="color:$info;">:file-lines:</i></h3></td><td><strong>The writing behind it</strong></td><td>Vertical scaling without the restart</td><td><a href="../../cloud-native/kubernetes/vertical-scaling-without-the-restart.md">vertical-scaling-without-the-restart.md</a></td></tr></tbody></table>
 
 ## What I learned
 

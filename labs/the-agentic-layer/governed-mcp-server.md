@@ -14,9 +14,7 @@ Its most useful feature is a deliberate limitation. The budget guard counts in m
 
 **What it needs.** Python. Runs fully offline in synthetic mode, with fictional data. No cluster required. Point it at a real OpenCost when you have one.
 
-→ [model-context-protocol](https://github.com/christian-dussol-ai-native/model-context-protocol)
-
-📄 The writing behind it: [Episode 1: MCP](../../ai-native/aaif-project-focus/episode-1-mcp.md), part of [AAIF Project Focus](../../ai-native/aaif-project-focus/)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>Connecting an agent is the easy part: what building a governed MCP server taught me</td><td><a href="https://medium.com/@christian.dussol/connecting-an-agent-is-the-easy-part-what-building-a-governed-mcp-server-taught-me-d333f1e82365">https://medium.com/@christian.dussol/connecting-an-agent-is-the-easy-part-what-building-a-governed-mcp-server-taught-me-d333f1e82365</a></td></tr><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub lab</strong></td><td>model-context-protocol</td><td><a href="https://github.com/christian-dussol-ai-native/model-context-protocol">https://github.com/christian-dussol-ai-native/model-context-protocol</a></td></tr><tr><td><h3><i class="fa-file-lines" style="color:$info;">:file-lines:</i></h3></td><td><strong>The writing behind it</strong></td><td>Episode 1: MCP</td><td><a href="../../ai-native/aaif-project-focus/episode-1-mcp.md">episode-1-mcp.md</a></td></tr></tbody></table>
 
 ## What I learned
 
