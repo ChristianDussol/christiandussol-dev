@@ -25,3 +25,6 @@ In November 2025 the CNCF launched the Certified Kubernetes AI Conformance Progr
 ### Read
 
 * **Medium article**: [Kubernetes AI Conformance: Technical Deep-Dive and Strategic Implications](https://medium.com/@christian.dussol/kubernetes-ai-conformance-technical-deep-dive-strategic-implications-e6748e281ad1)
+* **The announcement**: [CNCF Launches Certified Kubernetes AI Conformance Program](https://www.cncf.io/announcements/2025/11/11/cncf-launches-certified-kubernetes-ai-conformance-program/) _(11 November 2025)_
+* **The program itself**: [cncf/k8s-ai-conformance](https://github.com/cncf/k8s-ai-conformance) on GitHub, where the requirements and the certified platforms live
+* **The three primitives it requires, hands-on**: [Kubernetes as AI Substrate](kubernetes-as-ai-substrate/)

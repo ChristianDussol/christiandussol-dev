@@ -25,3 +25,6 @@ The playbook is not new. That is exactly why it is worth paying attention to.
 ### Read
 
 * **Medium article**: [The Agentic AI Foundation: Why 3 Competitors Just Changed the AI Landscape](https://medium.com/@christian.dussol/the-agentic-ai-foundation-why-3-competitors-just-changed-the-ai-landscape-b7f762bdc238)
+* **The announcement**: [Linux Foundation Announces the Formation of the Agentic AI Foundation](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation) _(9 December 2025)_
+* **The projects, as they stand**: [Agentic AI Foundation on LFX Insights](https://insights.linuxfoundation.org/collection/agentic-ai-foundation)
+* **Project by project on this site**: [AAIF Project Focus](aaif-project-focus/)
