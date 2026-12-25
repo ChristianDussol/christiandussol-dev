@@ -25,22 +25,7 @@ Kubernetes counts `nvidia.com/gpu` as whole devices. A pod that needs 4000 MiB s
 * **The mechanism in four steps.** EXPOSE, SHARE, LIMIT, MEASURE. Each physical GPU is registered as ten schedulable slots by default. Two pods with the same `nvidia.com/gpumem` request land on the same card. And `nvidia-smi` inside the container reports the ceiling it was given rather than the 15360 MiB the card actually has
 * **The DRA path, marked experimental.** The same slice requested through a `ResourceClaim` instead. DRA replaces the scheduling path, and HAMi-core still enforces the limits in the container
 
-### Three ways to share a GPU
-
-| Approach              | How it works                                                              | What it gives up                                    |
-| --------------------- | ------------------------------------------------------------------------- | --------------------------------------------------- |
-| Time-slicing          | Pods take turns on the GPU                                                | Nothing stops one of them from using all the memory |
-| MIG                   | The GPU is split physically, each partition with its own memory and cores | Available only on selected NVIDIA data-center GPUs  |
-| Software partitioning | A library inside each container enforces memory and compute limits        | Cache and memory bandwidth are not partitioned      |
-
-### Four components, one per layer
-
-| Component          | Layer         | What it does                                            |
-| ------------------ | ------------- | ------------------------------------------------------- |
-| Mutating webhook   | Admission     | Sets `schedulerName: hami-scheduler` on GPU pods        |
-| Scheduler extender | Control plane | Picks a GPU with room, writes the allocation            |
-| Device plugin      | Node          | Registers the GPU, injects HAMi-core into the container |
-| HAMi-core          | Container     | Enforces the memory and compute limits at runtime       |
+<div><figure><img src="../../.gitbook/assets/7 (1).png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/9 (1).png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ### Read the deep-dive
 

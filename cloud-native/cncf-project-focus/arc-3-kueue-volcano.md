@@ -30,15 +30,7 @@ A distributed AI training job needs all its GPUs at once. By default, Kubernetes
 **And what they do not do.** Kueue does not pick the node. Quota is not placement: without topology-aware scheduling, an admitted job can still get stuck. Native gang scheduling is off by default, in beta since Kubernetes v1.37 behind a feature gate. And Volcano only schedules the pods that name it; other pods keep using kube-scheduler.
 {% endhint %}
 
-### Three ways to enforce all-or-nothing
-
-Admission decides when a job may start. Scheduling decides where its pods land. The three mechanisms sit at different points on that line.
-
-| Mechanism      | What it decides                                                                                      | Where it stands                                                                                                       |
-| -------------- | ---------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| Kueue          | Admission only: when a job may start, and against which quota. Node choice is left to kube-scheduler | Kubernetes subproject owned by SIG Scheduling, v0.20.4 released in October 2026                                       |
-| Volcano        | Both: enqueue gates pod creation, and the gang plugin places the pods as one group                   | Created in March 2019, CNCF Sandbox on 9 April 2020, Incubating since 21 March 2022, v1.16.0 released in October 2026 |
-| kube-scheduler | Placement only: wait, reach the quorum, place all the pods in one decision                           | Built in, beta since Kubernetes v1.37, off by default behind a feature gate                                           |
+<figure><img src="../../.gitbook/assets/5 (1).png" alt="" width="375"><figcaption></figcaption></figure>
 
 ### Read the deep-dive
 

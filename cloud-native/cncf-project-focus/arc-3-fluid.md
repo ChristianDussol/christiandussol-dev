@@ -30,14 +30,7 @@ The China Merchants Bank case study puts it in one line: "when data is not ready
 **And what it does not do.** It is not a storage system, and not a cache engine itself. The first read stays cold unless the data is preloaded. The cache is bounded, 4 GiB in the tutorials. And acceleration depends on the runtime, because not every runtime caches.
 {% endhint %}
 
-### Four ways to feed a pod
-
-| Approach                 | What happens                                                     | Who operates it                          |
-| ------------------------ | ---------------------------------------------------------------- | ---------------------------------------- |
-| Direct PVC               | Every read goes to remote storage                                | Your storage provider                    |
-| Init container copy      | Each pod copies the data before it starts                        | You, in every manifest                   |
-| A cache you run yourself | Reads are shared, after the first one                            | You, as a separate service               |
-| Fluid                    | A cache engine declared, filled and placed as Kubernetes objects | Kubernetes, from a Dataset and a Runtime |
+<figure><img src="../../.gitbook/assets/7 (2).png" alt="" width="375"><figcaption></figcaption></figure>
 
 ### Read the deep-dive
 
