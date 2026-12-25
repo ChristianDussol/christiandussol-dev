@@ -34,7 +34,7 @@ Connection, behavior, execution. Three complementary layers, not three competing
 
 Then a fourth arrived in mid-2026: **agentgateway**, contributed by Solo.io. Not an afterthought, but what the pattern would predict. Once connection, behavior and execution are in place, the next thing you need is the operational layer that governs them all.
 
-→ **Read the arc-opener**: [Medium](https://medium.com/@christian.dussol/aaif-project-focus-series-why-the-standards-came-first-1dccce7606ea) · [LinkedIn Pulse](https://www.linkedin.com/pulse/aaif-project-focus-series-why-standards-came-first-christian-dussol-ao3be)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>AAIF Project Focus series: why the standards came first</td><td><a href="https://medium.com/@christian.dussol/aaif-project-focus-series-why-the-standards-came-first-1dccce7606ea">https://medium.com/@christian.dussol/aaif-project-focus-series-why-the-standards-came-first-1dccce7606ea</a></td></tr><tr><td><h3><i class="fa-linkedin" style="color:$primary;">:linkedin:</i></h3></td><td><strong>LinkedIn Pulse</strong></td><td>The same piece on LinkedIn</td><td><a href="https://www.linkedin.com/pulse/aaif-project-focus-series-why-standards-came-first-christian-dussol-ao3be">https://www.linkedin.com/pulse/aaif-project-focus-series-why-standards-came-first-christian-dussol-ao3be</a></td></tr></tbody></table>
 
 ***
 
