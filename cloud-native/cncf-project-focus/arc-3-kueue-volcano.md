@@ -13,7 +13,7 @@ The arc's third question: when is a workload admitted?
 
 A distributed AI training job needs all its GPUs at once. By default, Kubernetes places pods one at a time. Two jobs, 8 GPUs: each holds 4 and waits for 4 more, and both can wait forever. From the Kueue documentation: "two such jobs can deadlock by each holding a fraction of the resources the other needs."
 
-<figure><img src="../../.gitbook/assets/CNCF Project Focus - Kueue Volcano.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/CNCF Project Focus - Kueue Volcano.png" alt="Episode 9 title card: Kueue and Volcano, admit the whole job or none of it"><figcaption></figcaption></figure>
 
 ### 📎 Visual companion
 
@@ -30,17 +30,15 @@ A distributed AI training job needs all its GPUs at once. By default, Kubernetes
 **And what they do not do.** Kueue does not pick the node. Quota is not placement: without topology-aware scheduling, an admitted job can still get stuck. Native gang scheduling is off by default, in beta since Kubernetes v1.37 behind a feature gate. And Volcano only schedules the pods that name it; other pods keep using kube-scheduler.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/5 (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/5 (1).png" alt="Three components can enforce the same rule, each in its own way: Kueue decides at admission when a job may start rather than which node it runs on, Volcano is a separate scheduler with queues and fair sharing on top, and the built-in kube-scheduler offers gang scheduling in beta and off by default" width="375"><figcaption></figcaption></figure>
 
 ### Read the deep-dive
 
-→ [Understanding Kueue and Volcano: how a distributed job gets all its GPUs at once](https://medium.com/@christian.dussol/understanding-kueue-and-volcano-how-a-distributed-job-gets-all-its-gpus-at-once-6d3b104a6de6)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>Understanding Kueue and Volcano: how a distributed job gets all its GPUs at once</td><td><a href="https://medium.com/@christian.dussol/understanding-kueue-and-volcano-how-a-distributed-job-gets-all-its-gpus-at-once-6d3b104a6de6">https://medium.com/@christian.dussol/understanding-kueue-and-volcano-how-a-distributed-job-gets-all-its-gpus-at-once-6d3b104a6de6</a></td></tr><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub lab</strong></td><td>christian-dussol-cloud-native/kueue-volcano</td><td><a href="https://github.com/christian-dussol-cloud-native/kueue-volcano">https://github.com/christian-dussol-cloud-native/kueue-volcano</a></td></tr><tr><td><h3><i class="fa-flask" style="color:$info;">:flask:</i></h3></td><td><strong>Kueue quick start</strong></td><td>kueue.sigs.k8s.io</td><td><a href="https://kueue.sigs.k8s.io">https://kueue.sigs.k8s.io</a></td></tr><tr><td><h3><i class="fa-flask" style="color:$info;">:flask:</i></h3></td><td><strong>Volcano quick start</strong></td><td>volcano.sh</td><td><a href="https://volcano.sh">https://volcano.sh</a></td></tr></tbody></table>
 
 ### Run it yourself
 
 Two official quick starts, no GPU needed. The Kueue Quick Start runs a job through a queue. The Volcano Quick Start, Deploy a Volcano Job, starts three pods as one group.
-
-→ [kueue.sigs.k8s.io](https://kueue.sigs.k8s.io) · [volcano.sh](https://volcano.sh) · [GitHub repository](https://github.com/christian-dussol-cloud-native/kueue-volcano)
 
 ### Closing the arc
 

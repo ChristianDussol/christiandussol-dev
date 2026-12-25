@@ -14,7 +14,7 @@ Look at a single service-to-service call and five questions appear at once. Is i
 
 A service mesh moves that layer out of the application. **The app keeps business logic. The mesh handles security, traffic and telemetry.**
 
-<figure><img src="../../.gitbook/assets/1 (12).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1 (12).png" alt="Episode 6 title card: Istio, service mesh for Kubernetes"><figcaption></figcaption></figure>
 
 ### 📎 Visual companion
 
@@ -30,7 +30,7 @@ A service mesh moves that layer out of the application. **The app keeps business
 * **Ambient mode, and why it changes the trade-off.** No sidecars: one ztunnel per node handling L4 and mTLS, with an optional waypoint for L7. **L4 everywhere, L7 only where you need it**
 * **And whether you need one at all.** A mesh is infrastructure you operate. The article says plainly when it is not worth it: a few services in one repository, no platform team to run it, or nothing to take out of the services in the first place
 
-<div><figure><img src="../../.gitbook/assets/7.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/12.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src="../../.gitbook/assets/7.png" alt="The Istio architecture in sidecar mode: the istiod control plane distributes configuration over xDS and identities from its certificate authority to an Envoy proxy running beside each application, with mTLS between every proxy" width="375"><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/12.png" alt="Istio in ambient mode: no sidecars, one ztunnel per node handling layer 4 with an HBONE mTLS tunnel between nodes, and an optional waypoint proxy for layer 7, enabled on a namespace with two commands" width="375"><figcaption></figcaption></figure></div>
 
 ### Read the deep-dive
 

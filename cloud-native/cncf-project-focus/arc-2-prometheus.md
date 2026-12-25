@@ -11,7 +11,7 @@ description: >-
 
 The first episode of Arc 2 treats Prometheus not as a monitoring tool but as the metrics substrate of the entire observability stack. PromQL for FinOps, kube-prometheus-stack as a reference deployment and the governance layer that turns raw metrics into actionable cost data.
 
-<figure><img src="../../.gitbook/assets/1 (1).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1 (1).png" alt="Episode 4 title card: Prometheus, cloud-native metrics and monitoring" width="563"><figcaption></figcaption></figure>
 
 ### 📎 Visual companion
 
@@ -24,7 +24,7 @@ The first episode of Arc 2 treats Prometheus not as a monitoring tool but as the
 * Kyverno policies for metric hygiene and label enforcement
 * The Grafana dashboards I actually use in production
 
-<figure><img src="../../.gitbook/assets/5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/5.png" alt="From metrics to decisions: Prometheus discovers pods, namespaces, labels and nodes in the cluster, scrapes and stores them in its time-series database, takes batch jobs through the Pushgateway, then feeds Alertmanager for Slack and email and Grafana for per-team dashboards, cost attribution and utilisation views"><figcaption></figcaption></figure>
 
 ### Read the deep-dive
 

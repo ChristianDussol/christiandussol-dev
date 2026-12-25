@@ -11,7 +11,7 @@ description: >-
 
 eBPF is the technology that quietly rewrote the Kubernetes networking layer. This episode dissects Cilium as the reference implementation: what it replaces, what it enables and the common misconception about where iptables actually lives.
 
-<figure><img src="../../.gitbook/assets/1.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1.png" alt="Episode 3 title card: Cilium, kernel-native Kubernetes networking" width="563"><figcaption></figcaption></figure>
 
 ### 📎 Visual companion
 
@@ -24,7 +24,7 @@ eBPF is the technology that quietly rewrote the Kubernetes networking layer. Thi
 * Network policy enforcement at kernel speed
 * The iptables confusion: userspace configuration vs. kernel execution
 
-<figure><img src="../../.gitbook/assets/4 (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/4 (1).png" alt="The optimised kernel path: traffic from one pod to another has its network policy checked inside the Linux kernel by eBPF, which handles security, routing and observability on the same pass" width="375"><figcaption></figcaption></figure>
 
 ### Read the deep-dive
 

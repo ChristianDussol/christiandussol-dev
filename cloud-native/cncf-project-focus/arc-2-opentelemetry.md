@@ -10,7 +10,7 @@ description: >-
 
 OpenTelemetry is the vendor-neutral bet that won. This episode covers the Collector architecture, the reality of auto-instrumentation in a mixed Java/Python estate and how traces and metrics finally talk to each other when the pipeline is right.
 
-<figure><img src="../../.gitbook/assets/1 (2).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1 (2).png" alt="Episode 5 title card: OpenTelemetry, vendor-neutral unified observability" width="563"><figcaption></figcaption></figure>
 
 ### 📎 Visual companion
 
@@ -23,7 +23,7 @@ OpenTelemetry is the vendor-neutral bet that won. This episode covers the Collec
 * Correlating traces with metrics and logs without lock-in
 * The migration path from Jaeger-only tracing to full OTel
 
-<figure><img src="../../.gitbook/assets/9.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/9.png" alt="The OpenTelemetry architecture: instrumented microservices and infrastructure send OTLP to the Collector, which receives, processes and exports to Jaeger, Prometheus, Loki and Grafana, with the API, the SDK, OTLP and the Collector as the four core components"><figcaption></figcaption></figure>
 
 ### Read the deep-dive
 

@@ -10,7 +10,7 @@ description: >-
 
 The first episode of the CNCF Project Focus series examines Knative as a serverless substrate: scale-to-zero economics, the split between Serving and Eventing and the governance challenge of running ephemeral workloads in a regulated environment.
 
-<figure><img src="../../.gitbook/assets/1 (7).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1 (7).png" alt="Episode 1 title card: Knative, vendor-neutral serverless on Kubernetes" width="563"><figcaption></figcaption></figure>
 
 ### 📎 Visual companion
 
@@ -23,7 +23,7 @@ The first episode of the CNCF Project Focus series examines Knative as a serverl
 * Kyverno policies to enforce responsible serverless usage
 * When Knative is the right answer and when it is not
 
-<div><figure><img src="../../.gitbook/assets/4.png" alt="" width="375"><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/6.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src="../../.gitbook/assets/4.png" alt="A trading API active 9am to 6pm on weekdays uses 45 hours a week and is billed for 168; under scale-to-zero it pays for the 45, a 73 percent reduction" width="375"><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/6.png" alt="The scale-to-zero cycle: no traffic and zero pods at no cost, a request triggering a cold start of one to two seconds, pods serving while billing runs, then back to zero after sixty seconds idle" width="375"><figcaption></figcaption></figure></div>
 
 ### Read the deep-dive
 

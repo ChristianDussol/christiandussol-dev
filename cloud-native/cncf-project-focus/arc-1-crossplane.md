@@ -10,7 +10,7 @@ description: >-
 
 Crossplane is the most underrated CNCF project in the platform engineering space. This episode walks through the four core components, the migration path from Terraform and why Compositions are the right abstraction for a platform contract.
 
-<figure><img src="../../.gitbook/assets/CNCF Project Focus #2 - Crossplane.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/CNCF Project Focus #2 - Crossplane.png" alt="Episode 2 title card: Crossplane, one Kubernetes API for any cloud provider" width="563"><figcaption></figcaption></figure>
 
 ### 📎 Visual companion
 
@@ -23,7 +23,7 @@ Crossplane is the most underrated CNCF project in the platform engineering space
 * A Terraform-to-Crossplane migration path for financial services
 * Governance patterns: who owns what, and how Kyverno enforces it
 
-<div><figure><img src="../../.gitbook/assets/Crossplane.png" alt="" width="369"><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/Crossplane-4-components.png" alt="" width="352"><figcaption></figcaption></figure></div>
+<div><figure><img src="../../.gitbook/assets/Crossplane.png" alt="Crossplane sits between kubectl and four providers, AWS, Azure, Google Cloud and on-premises, all reached through one Kubernetes API" width="369"><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/Crossplane-4-components.png" alt="Crossplane&#x27;s four core components: a provider connects to a cloud platform and creates a managed resource, resources are bundled into a composition, and the composition is exposed to developers through an XRD as a simplified custom API" width="352"><figcaption></figcaption></figure></div>
 
 ### Read the deep-dive
 

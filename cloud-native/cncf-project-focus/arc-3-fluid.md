@@ -14,7 +14,7 @@ A Job copies 443.5 MiB of files from a remote Apache mirror. The first read take
 
 The China Merchants Bank case study puts it in one line: "when data is not ready, allocated accelerators wait." Once the GPU is shared, a GPU waiting on data is the next thing being wasted.
 
-<figure><img src="../../.gitbook/assets/CNCF Project Focus - Fluid.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/CNCF Project Focus - Fluid.png" alt="Episode 8 title card: Fluid, elastic data abstraction and acceleration for big data and AI applications in the cloud"><figcaption></figcaption></figure>
 
 ### 📎 Visual companion
 
@@ -30,14 +30,12 @@ The China Merchants Bank case study puts it in one line: "when data is not ready
 **And what it does not do.** It is not a storage system, and not a cache engine itself. The first read stays cold unless the data is preloaded. The cache is bounded, 4 GiB in the tutorials. And acceleration depends on the runtime, because not every runtime caches.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/7 (2).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/7 (2).png" alt="Four ways to feed a pod: a direct PVC where every read is remote, an init container that copies the data first, a shared cache you run and operate yourself, and Fluid, a cache engine orchestrated by Kubernetes" width="375"><figcaption></figcaption></figure>
 
 ### Read the deep-dive
 
-→ [Understanding Fluid: how Kubernetes pods get their data next to the GPU](https://medium.com/@christian.dussol/understanding-fluid-how-kubernetes-pods-get-their-data-next-to-the-gpu-f91fb67222e9)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>Understanding Fluid: how Kubernetes pods get their data next to the GPU</td><td><a href="https://medium.com/@christian.dussol/understanding-fluid-how-kubernetes-pods-get-their-data-next-to-the-gpu-f91fb67222e9">https://medium.com/@christian.dussol/understanding-fluid-how-kubernetes-pods-get-their-data-next-to-the-gpu-f91fb67222e9</a></td></tr><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub lab</strong></td><td>christian-dussol-cloud-native/fluid</td><td><a href="https://github.com/christian-dussol-cloud-native/fluid">https://github.com/christian-dussol-cloud-native/fluid</a></td></tr><tr><td><h3><i class="fa-flask" style="color:$info;">:flask:</i></h3></td><td><strong>Official tutorials</strong></td><td>fluid-cloudnative.github.io/docs</td><td><a href="https://fluid-cloudnative.github.io/docs">https://fluid-cloudnative.github.io/docs</a></td></tr></tbody></table>
 
 ### Run it yourself
 
 Four official tutorials, in the order the episode follows them. Quick Start installs Fluid on a cluster. Accelerate Data Accessing (POSIX) reads the same data twice. Data Preloading warms the cache before the pod starts. Cache Co-locality runs the pod next to its cache. The timings in the carousel come from those tutorials, with the caveat the documentation itself states: they depend on your network environment.
-
-→ [fluid-cloudnative.github.io/docs](https://fluid-cloudnative.github.io/docs) · [GitHub repository](https://github.com/christian-dussol-cloud-native/fluid)
