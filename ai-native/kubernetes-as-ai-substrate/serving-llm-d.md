@@ -38,9 +38,9 @@ The answer turned out to be neither everything nor nothing, and the interesting 
 
 A simulator does not remove the need for hardware. **It changes what you need the hardware for.** The expensive hours stop being spent finding out what you should have asked, and start being spent checking the two or three answers that survived a hundred runs on a laptop.
 
-→ **Read it**: [Medium](https://medium.com/@christian.dussol/exploring-inference-architecture-without-a-gpu-cluster-concept-brief-49786a876fe9) · [LinkedIn Pulse](https://www.linkedin.com/pulse/exploring-inference-architecture-without-gpu-cluster-concept-dussol-t1w4e/)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>Exploring inference architecture without a GPU cluster (concept brief)</td><td><a href="https://medium.com/@christian.dussol/exploring-inference-architecture-without-a-gpu-cluster-concept-brief-49786a876fe9">https://medium.com/@christian.dussol/exploring-inference-architecture-without-a-gpu-cluster-concept-brief-49786a876fe9</a></td></tr><tr><td><h3><i class="fa-flask" style="color:$info;">:flask:</i></h3></td><td><strong>Runnable lab</strong></td><td>What a CPU-only simulator lets you learn about serving, and where silicon becomes unavoidable</td><td><a href="../../labs/the-ai-substrate/blis-serving-simulator.md">blis-serving-simulator.md</a></td></tr></tbody></table>
 
-→ **Run it**: [Serving: what a simulator lets you learn without a GPU](../../labs/the-ai-substrate/blis-serving-simulator.md) in Labs
+Also on [LinkedIn Pulse](https://www.linkedin.com/pulse/exploring-inference-architecture-without-gpu-cluster-concept-dussol-t1w4e/).
 
 ***
 

@@ -14,7 +14,7 @@ AGENTS.md is where a repository writes that down.
 
 This episode is in two halves. The first is the format. The second is the evidence, **and the evidence is not uniform.**
 
-<figure><img src="../../.gitbook/assets/1 (11).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1 (11).png" alt="AAIF Project Focus, episode 2 title card: AGENTS.md, the open format used across more than 60,000 repositories to give coding agents project context"><figcaption></figcaption></figure>
 
 ### Part one: the format
 
@@ -23,8 +23,6 @@ A Markdown file at the root of your repository. No schema, no frontmatter, no to
 What makes it worth having is that it is shared. Codex, Cursor, Copilot, goose and twenty-plus other tools read the same file. Without a common format, each tool asks for its own. A large repository can carry one per package: the OpenAI Codex repository currently has 88.
 
 The format spread before it was standardised. In December 2025 OpenAI donated it to the Agentic AI Foundation, under the Linux Foundation, alongside Anthropic's MCP and Block's goose. MIT licensed, community-governed, and used across more than 60,000 repositories.
-
-📎 **See it**: [AAIF Project Focus: AGENTS.md carousel (PDF)](https://github.com/christian-dussol-ai-native/AGENTS.md/blob/main/carousel/AAIF%20Project%20Focus%20-%20AGENTS.md.pdf), an 11-slide introduction that assumes no prior exposure to agentic coding tools
 
 ### Part two: what the evidence says
 
@@ -47,9 +45,7 @@ The format is simple, portable across tools and now governed. That much is settl
 
 Gloaguen's closing recommendation is the one I would keep: any attempt to improve performance should be rigorously evaluated before deployment. In a regulated environment, that phrasing is familiar. **It is the difference between a practice you adopted and a practice you can defend.**
 
-→ **Read it**: [Medium](https://medium.com/@christian.dussol/a-readme-for-agents-what-agents-md-is-and-what-the-evidence-says-15ef5f935740)
-
-→ **Browse it**: [AGENTS.md](https://github.com/christian-dussol-ai-native/AGENTS.md) on GitHub, a resource repository with nothing to install and nothing to run
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><picture><source srcset="../../.gitbook/assets/medium-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/medium-mark-32-light.svg" alt="Medium" data-size="line"></picture></td><td><strong>Medium article</strong></td><td>A README for agents: what AGENTS.md is, and what the evidence says</td><td><a href="https://medium.com/@christian.dussol/a-readme-for-agents-what-agents-md-is-and-what-the-evidence-says-15ef5f935740">https://medium.com/@christian.dussol/a-readme-for-agents-what-agents-md-is-and-what-the-evidence-says-15ef5f935740</a></td></tr><tr><td><picture><source srcset="../../.gitbook/assets/github-mark-32-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/github-mark-32-light.svg" alt="GitHub" data-size="line"></picture></td><td><strong>GitHub</strong></td><td>christian-dussol-ai-native/AGENTS.md, a resource repository with nothing to install and nothing to run</td><td><a href="https://github.com/christian-dussol-ai-native/AGENTS.md">https://github.com/christian-dussol-ai-native/AGENTS.md</a></td></tr><tr><td><h3><i class="fa-paperclip" style="color:$primary;">:paperclip:</i></h3></td><td><strong>Carousel (PDF)</strong></td><td>AAIF Project Focus: AGENTS.md, an 11-slide introduction that assumes no prior exposure to agentic coding tools</td><td><a href="https://github.com/christian-dussol-ai-native/AGENTS.md/blob/main/carousel/AAIF%20Project%20Focus%20-%20AGENTS.md.pdf">https://github.com/christian-dussol-ai-native/AGENTS.md/blob/main/carousel/AAIF%20Project%20Focus%20-%20AGENTS.md.pdf</a></td></tr></tbody></table>
 
 ***
 
