@@ -13,7 +13,7 @@ Sixty-nine percent of organizations exceeded their cloud budgets in 2023. Twenty
 
 But the statistics miss the point. The organizations getting FinOps right are not just cutting costs. They are moving faster, innovating more, and outpacing competitors who treat cloud spending as an unavoidable burden. The difference is that they stopped seeing the cloud bill as a cost center and started seeing it as a lever.
 
-<figure><img src="../../.gitbook/assets/1 (13).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1 (13).png" alt="FinOps carousel cover: Maximizing cloud business value"><figcaption></figcaption></figure>
 
 📎 **Visual companion**: [FinOps carousel (PDF)](https://github.com/christian-dussol-cloud-computing/FinOps/blob/main/carousel/Finops.pdf)
 

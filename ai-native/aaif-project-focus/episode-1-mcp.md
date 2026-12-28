@@ -20,7 +20,7 @@ For a reader who has not built one. The M×N problem it solves, three agents and
 
 Then the line the rest of the piece rests on: **the protocol carries the call, not the decision.** Over HTTP it can authenticate who connected, as an OAuth 2.1 resource server. It never sees the reasoning that produced the call. MCP standardises the connection, and leaves four things it does not settle on its own: identity, authorization, audit, cost.
 
-<figure><img src="../../.gitbook/assets/4 (2).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/4 (2).png" alt="One host, many clients, one client per server: a host holding three MCP clients, each joined over JSON-RPC 2.0 to its own server, GitHub, Kubernetes and Slack" width="563"><figcaption></figcaption></figure>
 
 ### Part two: what building a governed one taught me
 
@@ -37,7 +37,7 @@ A server exposing Kubernetes cluster costs from OpenCost to an agent, under leas
 
 The build hit a limit in the wrong place. Three days later, the protocol shipped its largest change since launch, and the first under foundation governance. The six changes describe one movement: **the core gets smaller, and most of what leaves it does not disappear. It moves somewhere it can be held.**
 
-<figure><img src="../../.gitbook/assets/8.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/8.png" alt="Capability moved: the MCP core splitting into three, extensions as a versioned governed perimeter, payload where state becomes an argument, and infrastructure carrying routing and observability" width="563"><figcaption></figcaption></figure>
 
 * **The property was already there.** MCP speaks JSON-RPC 2.0, whose 2010 specification opens by calling itself stateless. The revision is not converging on someone else's standard, it is returning to a property of the thing it was already built on
 * **Six times the core got smaller.** The handshake goes, routing moves to headers, the cache borrows Cache-Control, state becomes an explicit argument, the logging leaves. Even the missing-resource error falls back to the standard JSON-RPC code, which nobody else will write about and which is the whole movement in miniature
