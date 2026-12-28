@@ -24,6 +24,8 @@ What makes it worth having is that it is shared. Codex, Cursor, Copilot, goose a
 
 The format spread before it was standardised. In December 2025 OpenAI donated it to the Agentic AI Foundation, under the Linux Foundation, alongside Anthropic's MCP and Block's goose. MIT licensed, community-governed, and used across more than 60,000 repositories.
 
+<figure><img src="../../.gitbook/assets/3.png" alt="" width="563"><figcaption></figcaption></figure>
+
 ### Part two: what the evidence says
 
 The interesting question is not what the format is, but whether it works. Two peer-reviewed studies reached conclusions that look opposite, and reading them together is more instructive than either alone.
