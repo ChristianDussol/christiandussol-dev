@@ -22,6 +22,8 @@ goose is the third piece: **the local process that holds a model, its tools and 
 * **How goose fits together on your machine.** Local-first and model-agnostic, an MCP client you can point at any provider
 * **What it packages that a prompt cannot.** Workflows as versioned files rather than instructions passed around a channel
 
+<figure><img src="../../.gitbook/assets/5 (2).png" alt="" width="563"><figcaption></figcaption></figure>
+
 → **Browse it**: [goose](https://github.com/christian-dussol-ai-native/goose) on GitHub, a resource repository with nothing to install and nothing to run
 
 ### Where it sits in the series
