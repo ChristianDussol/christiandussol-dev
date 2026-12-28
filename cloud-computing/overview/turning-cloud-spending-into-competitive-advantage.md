@@ -5,13 +5,15 @@ description: >-
   management.
 ---
 
-# FinOps: Turning cloud spending into competitive advantage
+# Turning cloud spending into competitive advantage
 
 ## How to transform cloud costs from a necessary evil into a strategic advantage for innovation
 
 Sixty-nine percent of organizations exceeded their cloud budgets in 2023. Twenty-seven percent of all cloud spending is pure waste. Global cloud spend is heading toward $723 billion, with AI driving a 21.5% surge.
 
 But the statistics miss the point. The organizations getting FinOps right are not just cutting costs. They are moving faster, innovating more, and outpacing competitors who treat cloud spending as an unavoidable burden. The difference is that they stopped seeing the cloud bill as a cost center and started seeing it as a lever.
+
+<figure><img src="../../.gitbook/assets/1 (13).png" alt=""><figcaption></figcaption></figure>
 
 📎 **Visual companion**: [FinOps carousel (PDF)](https://github.com/christian-dussol-cloud-computing/FinOps/blob/main/carousel/Finops.pdf)
 
