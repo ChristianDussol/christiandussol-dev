@@ -7,7 +7,7 @@ description: >-
 
 # About
 
-I build cloud-native solutions for Treasury & Capital Markets. This site is where I publish what I learn while doing it: the deep-dives, the experiments, the patterns that survived contact with production.
+I build cloud-native platforms for Treasury & Capital Markets. What I write about is making agentic AI governable and auditable from a regulated seat, with the FinOps question in front: what an agent spends, and who can account for it. This site is where that work gets published: the deep-dives, the labs, the patterns that survived contact with production.
 
 ### How I got here
 
@@ -21,7 +21,9 @@ I'm Director of Engineering in financial services, leading cloud and platform en
 
 I started writing because I wanted to make sense of what I was building. Internal documentation was never enough: it captured decisions, but not the reasoning that produced them. Writing publicly forced me to be honest about what I actually understood versus what I was just nodding along to.
 
-What started as personal clarification became a public corpus. The CNCF Project Focus series, the Skills series, the FinOps writing, they all share the same underlying question: how does this technology actually behave when you deploy it in a regulated, cost-conscious environment with real users and real constraints? That's the angle I find most absent in the cloud-native discourse, and the one I try to fill.
+What started as personal clarification became a public corpus, and it spans three communities that each hold part of the problem: CNCF for the technical foundation (Kubernetes, OpenTelemetry, Kyverno, platform engineering), FINOS for the domain and its governance, AAIF for the agentic protocols (MCP, AGENTS.md). The series share one underlying question: how does this technology actually behave when you deploy it in a regulated, cost-conscious environment with real users and real constraints? That's the angle I find most absent in the cloud-native discourse, and the one I try to fill.
+
+The series are written for someone meeting the project for the first time. They exist to make these projects discoverable, so the explanation comes before the opinion.
 
 I write in English because that's where my technical community lives. I publish on Medium, LinkedIn, and GitHub because that's where engineers discuss this work. This site is the index: the canonical place where everything comes together.
 
