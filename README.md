@@ -39,6 +39,4 @@ If you want the longer version, how I got here, why I write, what I'm working to
 
 ### Find me
 
-* **LinkedIn**: [linkedin.com/in/christiandussol](https://linkedin.com/in/christiandussol)
-* **Medium**: [medium.com/@christian.dussol](https://medium.com/@christian.dussol)
-* **GitHub**: [github.com/ChristianDussol](https://github.com/ChristianDussol)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-linkedin" style="color:$primary;">:linkedin:</i></h3></td><td><strong>LinkedIn</strong></td><td>Where the posts and the carousels go out, and where most of the conversation happens.</td><td><a href="https://linkedin.com/in/christiandussol">https://linkedin.com/in/christiandussol</a></td></tr><tr><td><h3><i class="fa-medium" style="color:$primary;">:medium:</i></h3></td><td><strong>Medium</strong></td><td>Where the long-form originals live. Every deep-dive on this site points back to its Medium article.</td><td><a href="https://medium.com/@christian.dussol">https://medium.com/@christian.dussol</a></td></tr><tr><td><h3><i class="fa-github" style="color:$primary;">:github:</i></h3></td><td><strong>GitHub</strong></td><td>The code behind the writing, across three organizations.</td><td><a href="https://github.com/ChristianDussol">https://github.com/ChristianDussol</a></td></tr></tbody></table>
